@@ -1,0 +1,8 @@
+budget_name,budget,actual,remaining,pct_used,status,thresholds_crossed
+Development,1000.0,1007.84649,-7.846490000000017,100.78464899999999,Exceeded,"50%, 80%, 100%"
+E-commerce,3000.0,1929.518592,1070.481408,64.3172864,Watch,50%
+Analytics,1500.0,1344.5542149999999,155.44578500000011,89.63694766666666,Warning,"50%, 80%"
+Customer Services,800.0,570.187536,229.81246399999998,71.273442,Watch,50%
+IT Operations,700.0,874.95177,-174.95177,124.99311,Exceeded,"50%, 80%, 100%"
+(untagged - no department budget),0.0,117.12,-117.12,,No budget,
+Organization total,5000.0,5844.178602999999,-844.1786029999994,116.88357205999999,Exceeded,"50%, 80%, 100%"
