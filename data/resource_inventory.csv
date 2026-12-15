@@ -1,0 +1,61 @@
+resource_id,name,department,project,environment,owner,cost_center,service_code,region,resource_key,quantity,unit,hours_per_month,start_date,monthly_growth,usage_profile,notes
+i-dev-web-01,dev-web-01,Development,DevPortal,Development,DevTeam,CC1001,AmazonEC2,us-east-1,t3.large,1,Hrs,730,2026-06-01,0,business_hours,Developer environment
+i-dev-web-02,dev-web-02,Development,DevPortal,Development,DevTeam,CC1001,AmazonEC2,us-east-1,t3.large,1,Hrs,730,2026-06-01,0,business_hours,Developer environment
+i-dev-web-03,dev-web-03,Development,DevPortal,Development,DevTeam,CC1001,AmazonEC2,us-east-1,t3.large,1,Hrs,730,2026-06-01,0,business_hours,Developer environment
+i-dev-web-04,dev-web-04,Development,DevPortal,Development,DevTeam,CC1001,AmazonEC2,us-east-1,t3.large,1,Hrs,730,2026-06-01,0,business_hours,Developer environment
+i-dev-web-05,dev-web-05,Development,DevPortal,Development,DevTeam,CC1001,AmazonEC2,us-east-1,t3.large,1,Hrs,730,2026-07-01,0,business_hours,Developer environment
+i-dev-web-06,dev-web-06,Development,DevPortal,Development,DevTeam,CC1001,AmazonEC2,us-east-1,t3.large,1,Hrs,730,2026-09-01,0,business_hours,Developer environment
+i-dev-web-07,dev-web-07,Development,DevPortal,Development,DevTeam,CC1001,AmazonEC2,us-east-1,t3.large,1,Hrs,730,2026-10-01,0,business_hours,Developer environment
+i-dev-build-01,dev-build-01,Development,BuildFarm,Development,DevTeam,CC1001,AmazonEC2,us-east-1,m5.xlarge,1,Hrs,730,2026-06-01,0,low_steady,Build server
+i-dev-build-02,dev-build-02,Development,BuildFarm,Development,DevTeam,CC1001,AmazonEC2,us-east-1,m5.xlarge,1,Hrs,730,2026-06-01,0,low_steady,Build server
+i-dev-ci-runner,dev-ci-runner,Development,BuildFarm,Development,DevTeam,CC1001,AmazonEC2,us-east-1,c5.xlarge,1,Hrs,730,2026-06-01,0,bursty,CI runner with short heavy bursts
+i-legacy-test,legacy-test,,,Test,,,AmazonEC2,us-east-1,m5.large,1,Hrs,730,2026-06-01,0,idle,Old test box nobody claims
+vol-dev-ebs,dev-ebs-volumes,Development,DevPortal,Development,DevTeam,CC1001,AmazonEC2,us-east-1,gp3,1200,GB-Mo,,2026-06-01,0.03,storage,Attached EBS volumes
+s3-dev-artifacts-current,dev-build-artifacts (current builds),Development,BuildFarm,Development,DevTeam,CC1001,AmazonS3,us-east-1,Standard,600,GB-Mo,,2026-06-01,0.04,frequent,Build artifacts from the last 90 days
+s3-dev-artifacts-old,dev-build-artifacts (old builds),Development,BuildFarm,Development,DevTeam,CC1001,AmazonS3,us-east-1,Standard,2000,GB-Mo,,2026-06-01,0.06,rare,Build artifacts older than 90 days
+i-shop-web-01,shop-web-01,E-commerce,ECommerce,Production,WebTeam,CC2001,AmazonEC2,us-east-1,m5.xlarge,1,Hrs,730,2026-06-01,0,diurnal_web,Storefront web tier
+i-shop-web-02,shop-web-02,E-commerce,ECommerce,Production,WebTeam,CC2001,AmazonEC2,us-east-1,m5.xlarge,1,Hrs,730,2026-06-01,0,diurnal_web,Storefront web tier
+i-shop-web-03,shop-web-03,E-commerce,ECommerce,Production,WebTeam,CC2001,AmazonEC2,us-east-1,m5.xlarge,1,Hrs,730,2026-06-01,0,diurnal_web,Storefront web tier
+i-shop-web-04,shop-web-04,E-commerce,ECommerce,Production,WebTeam,CC2001,AmazonEC2,us-east-1,m5.xlarge,1,Hrs,730,2026-06-01,0,diurnal_web,Storefront web tier
+i-shop-web-05,shop-web-05,E-commerce,ECommerce,Production,WebTeam,CC2001,AmazonEC2,us-east-1,m5.xlarge,1,Hrs,730,2026-06-01,0,diurnal_web,Storefront web tier
+i-shop-web-06,shop-web-06,E-commerce,ECommerce,Production,WebTeam,CC2001,AmazonEC2,us-east-1,m5.xlarge,1,Hrs,730,2026-06-01,0,diurnal_web,Storefront web tier
+i-shop-web-07,shop-web-07,E-commerce,ECommerce,Production,WebTeam,CC2001,AmazonEC2,us-east-1,m5.xlarge,1,Hrs,730,2026-10-01,0,diurnal_web,Added ahead of holiday traffic
+i-shop-worker-01,shop-worker-01,E-commerce,ECommerce,Production,WebTeam,CC2001,AmazonEC2,us-east-1,m5.large,1,Hrs,730,2026-06-01,0,steady,Order processing worker
+i-shop-worker-02,shop-worker-02,E-commerce,ECommerce,Production,WebTeam,CC2001,AmazonEC2,us-east-1,m5.large,1,Hrs,730,2026-06-01,0,steady,Order processing worker
+db-shop-primary,shop-db-primary,E-commerce,ECommerce,Production,DBATeam,CC2001,AmazonRDS,us-east-1,db.r5.large,1,Hrs,730,2026-06-01,0,steady,MySQL primary
+db-shop-replica,shop-db-replica,E-commerce,ECommerce,Production,DBATeam,CC2001,AmazonRDS,us-east-1,db.r5.large,1,Hrs,730,2026-06-01,0,steady,MySQL read replica
+db-shop-storage,shop-db-storage,E-commerce,ECommerce,Production,DBATeam,CC2001,AmazonRDS,us-east-1,rds-gp3,1000,GB-Mo,,2026-06-01,0.02,storage,GP3 storage for primary and replica
+alb-shop-public,shop-alb-public,E-commerce,ECommerce,Production,WebTeam,CC2001,AWSELB,us-east-1,alb-hours,1,Hrs,730,2026-06-01,0,steady,Public load balancer
+alb-shop-public-lcu,shop-alb-public (capacity units),E-commerce,ECommerce,Production,WebTeam,CC2001,AWSELB,us-east-1,alb-lcu,7000,LCU-Hrs,,2026-06-01,0.05,diurnal_web,About 13 LCU on average
+alb-shop-internal,shop-alb-internal,E-commerce,ECommerce,Production,WebTeam,CC2001,AWSELB,us-east-1,alb-hours,1,Hrs,730,2026-06-01,0,steady,Internal load balancer
+alb-shop-internal-lcu,shop-alb-internal (capacity units),E-commerce,ECommerce,Production,WebTeam,CC2001,AWSELB,us-east-1,alb-lcu,2200,LCU-Hrs,,2026-06-01,0.03,diurnal_web,About 3 LCU on average
+vol-shop-ebs,shop-ebs-volumes,E-commerce,ECommerce,Production,WebTeam,CC2001,AmazonEC2,us-east-1,gp3,1000,GB-Mo,,2026-06-01,0.02,storage,Attached EBS volumes
+s3-shop-media,shop-product-media,E-commerce,ECommerce,Production,WebTeam,CC2001,AmazonS3,us-east-1,Standard,3000,GB-Mo,,2026-06-01,0.03,frequent,Product images served to customers
+s3-shop-logs,shop-app-logs,E-commerce,ECommerce,Production,WebTeam,CC2001,AmazonS3,us-east-1,Standard,1800,GB-Mo,,2026-06-01,0.07,rare,Application logs kept for audit
+i-ana-spark-01,ana-spark-01,Analytics,DataPlatform,Production,DataTeam,CC3001,AmazonEC2,us-east-1,r5.large,1,Hrs,730,2026-06-01,0,business_hours_heavy,Spark worker
+i-ana-spark-02,ana-spark-02,Analytics,DataPlatform,Production,DataTeam,CC3001,AmazonEC2,us-east-1,r5.large,1,Hrs,730,2026-06-01,0,business_hours_heavy,Spark worker
+i-ana-spark-03,ana-spark-03,Analytics,DataPlatform,Production,DataTeam,,AmazonEC2,us-east-1,r5.large,1,Hrs,730,2026-08-01,0,business_hours_heavy,Spark worker (CostCenter tag missing)
+i-ana-etl-01,ana-etl-01,Analytics,DataPlatform,Production,DataTeam,CC3001,AmazonEC2,us-east-1,m5.2xlarge,1,Hrs,730,2026-06-01,0,low_steady,Nightly ETL server
+athena-ana,athena-queries,Analytics,DataPlatform,Production,DataTeam,CC3001,AmazonAthena,us-east-1,data-scanned,45,Terabytes,,2026-06-01,0.06,weekday,Ad hoc and dashboard queries
+vol-ana-ebs,ana-ebs-volumes,Analytics,DataPlatform,Production,DataTeam,CC3001,AmazonEC2,us-east-1,gp3,800,GB-Mo,,2026-06-01,0.03,storage,Attached EBS volumes
+s3-ana-active,analytics-datalake (active datasets),Analytics,DataPlatform,Production,DataTeam,CC3001,AmazonS3,us-east-1,Standard,7000,GB-Mo,,2026-06-01,0.05,frequent,Data used by current dashboards
+s3-ana-reports,analytics-datalake (historical reports),Analytics,DataPlatform,Production,DataTeam,CC3001,AmazonS3,us-east-1,Standard,5000,GB-Mo,,2026-06-01,0.04,infrequent,Reports opened a few times a quarter
+s3-ana-raw-old,analytics-datalake (raw data over 1 year),Analytics,DataPlatform,Production,DataTeam,CC3001,AmazonS3,us-east-1,Standard,3000,GB-Mo,,2026-06-01,0.02,rare,Raw files kept for compliance
+i-cs-portal-01,cs-portal-01,Customer Services,SupportDesk,Production,SupportTeam,CC4001,AmazonEC2,ca-central-1,t3.medium,1,Hrs,730,2026-06-01,0,steady,Support portal
+i-cs-portal-02,cs-portal-02,Customer Services,SupportDesk,Production,SupportTeam,CC4001,AmazonEC2,ca-central-1,t3.medium,1,Hrs,730,2026-06-01,0,steady,Support portal
+lambda-cs-req,support-api (requests),Customer Services,SupportDesk,Production,SupportTeam,CC4001,AWSLambda,ca-central-1,requests,40000000,Requests,,2026-06-01,0.04,weekday,Ticket API invocations
+lambda-cs-gbs,support-api (compute),Customer Services,SupportDesk,Production,SupportTeam,CC4001,AWSLambda,ca-central-1,gb-seconds,6000000,Lambda-GB-Second,,2026-06-01,0.04,weekday,512 MB at about 300 ms per call
+ddb-cs-reads,support-tickets (reads),Customer Services,SupportDesk,Production,SupportTeam,CC4001,AmazonDynamoDB,ca-central-1,read-request-units,300000000,ReadRequestUnits,,2026-06-01,0.04,weekday,On-demand reads
+ddb-cs-writes,support-tickets (writes),Customer Services,SupportDesk,Production,SupportTeam,CC4001,AmazonDynamoDB,ca-central-1,write-request-units,80000000,WriteRequestUnits,,2026-06-01,0.04,weekday,On-demand writes
+ddb-cs-storage,support-tickets (storage),Customer Services,SupportDesk,Production,SupportTeam,CC4001,AmazonDynamoDB,ca-central-1,storage,175,GB-Mo,,2026-06-01,0.03,storage,Billable storage after the 25 GB free tier
+s3-cs-attachments,support-attachments,Customer Services,SupportDesk,Production,SupportTeam,CC4001,AmazonS3,ca-central-1,Standard,1500,GB-Mo,,2026-06-01,0.04,frequent,Customer ticket attachments
+cw-cs-logs,support-api logs,Customer Services,SupportDesk,Production,SupportTeam,CC4001,AmazonCloudWatch,ca-central-1,log-ingestion,220,GB,,2026-06-01,0.05,weekday,DEBUG level logging left on
+i-ops-monitor-01,ops-monitor-01,IT Operations,Monitoring,Production,ITTeam,CC5001,AmazonEC2,us-east-1,t3.medium,1,Hrs,730,2026-06-01,0,steady,Monitoring stack
+i-ops-monitor-02,ops-monitor-02,IT Operations,Monitoring,Production,ITTeam,CC5001,AmazonEC2,us-east-1,t3.medium,1,Hrs,730,2026-06-01,0,steady,Monitoring stack
+cw-ops-metrics,custom metrics,IT Operations,Monitoring,Production,ITTeam,CC5001,AmazonCloudWatch,us-east-1,custom-metrics,400,Metrics,,2026-06-01,0.03,storage,Custom application metrics
+cw-ops-logs,central log ingestion,IT Operations,Monitoring,Production,ITTeam,CC5001,AmazonCloudWatch,us-east-1,log-ingestion,200,GB,,2026-06-01,0.04,weekday,Central logs
+bkp-ebs-snapshots,ebs daily snapshots (90 day retention),IT Operations,Backup,Production,ITTeam,CC5001,AmazonEC2,us-east-1,ebs-snapshot,6000,GB-Mo,,2026-06-01,0,storage,1500 GB base plus about 50 GB changed per day kept 90 days
+bkp-s3-warm,s3 backups,IT Operations,Backup,Production,ITTeam,CC5001,AWSBackup,us-east-1,s3-warm-backup,1800,GB-Mo,,2026-06-01,0.03,storage,AWS Backup for S3
+bkp-s3-dr-copy,s3 backups (DR copy),IT Operations,Backup,Production,ITTeam,CC5001,AWSBackup,us-west-2,s3-warm-backup,1800,GB-Mo,,2026-06-01,0.03,storage,Cross-region copy of every S3 backup
+bkp-ddb-warm,dynamodb backups,IT Operations,Backup,Production,ITTeam,CC5001,AWSBackup,us-east-1,dynamodb-warm-backup,400,GB-Mo,,2026-06-01,0.03,storage,All kept in warm storage
+vol-orphaned,unattached volumes,,,,,,AmazonEC2,us-east-1,gp3,600,GB-Mo,,2026-07-01,0,storage,Left behind after a migration
