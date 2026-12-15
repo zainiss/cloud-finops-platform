@@ -1,0 +1,876 @@
+[
+  {
+    "product": {
+      "productFamily": "Compute Instance",
+      "attributes": {
+        "servicecode": "AmazonEC2",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "BoxUsage:t3.micro",
+        "productFamily": "Compute Instance",
+        "instanceType": "t3.micro",
+        "vcpu": "2",
+        "memory": "1 GiB",
+        "operatingSystem": "Linux",
+        "tenancy": "Shared",
+        "preInstalledSw": "NA",
+        "capacitystatus": "Used"
+      },
+      "sku": "CRAJUW7BTXFMT2UJ"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonEC2",
+    "terms": {
+      "OnDemand": {
+        "CRAJUW7BTXFMT2UJ.JRTCKXETXF": {
+          "priceDimensions": {
+            "CRAJUW7BTXFMT2UJ.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "On Demand Linux t3.micro Instance Hour",
+              "appliesTo": [],
+              "rateCode": "CRAJUW7BTXFMT2UJ.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0104000000"
+              }
+            }
+          },
+          "sku": "CRAJUW7BTXFMT2UJ",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      },
+      "Reserved": {
+        "CRAJUW7BTXFMT2UJ.4NA7Y494T4": {
+          "priceDimensions": {
+            "CRAJUW7BTXFMT2UJ.4NA7Y494T4.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "1 year standard reserved, no upfront",
+              "appliesTo": [],
+              "rateCode": "CRAJUW7BTXFMT2UJ.4NA7Y494T4.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0065000000"
+              }
+            }
+          },
+          "sku": "CRAJUW7BTXFMT2UJ",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "4NA7Y494T4",
+          "termAttributes": {
+            "LeaseContractLength": "1yr",
+            "OfferingClass": "standard",
+            "PurchaseOption": "No Upfront"
+          }
+        }
+      }
+    },
+    "version": "20261215000000"
+  },
+  {
+    "product": {
+      "productFamily": "Compute Instance",
+      "attributes": {
+        "servicecode": "AmazonEC2",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "BoxUsage:t3.small",
+        "productFamily": "Compute Instance",
+        "instanceType": "t3.small",
+        "vcpu": "2",
+        "memory": "2 GiB",
+        "operatingSystem": "Linux",
+        "tenancy": "Shared",
+        "preInstalledSw": "NA",
+        "capacitystatus": "Used"
+      },
+      "sku": "QA3NBPZEQKZ2K9AR"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonEC2",
+    "terms": {
+      "OnDemand": {
+        "QA3NBPZEQKZ2K9AR.JRTCKXETXF": {
+          "priceDimensions": {
+            "QA3NBPZEQKZ2K9AR.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "On Demand Linux t3.small Instance Hour",
+              "appliesTo": [],
+              "rateCode": "QA3NBPZEQKZ2K9AR.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0208000000"
+              }
+            }
+          },
+          "sku": "QA3NBPZEQKZ2K9AR",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      },
+      "Reserved": {
+        "QA3NBPZEQKZ2K9AR.4NA7Y494T4": {
+          "priceDimensions": {
+            "QA3NBPZEQKZ2K9AR.4NA7Y494T4.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "1 year standard reserved, no upfront",
+              "appliesTo": [],
+              "rateCode": "QA3NBPZEQKZ2K9AR.4NA7Y494T4.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0130000000"
+              }
+            }
+          },
+          "sku": "QA3NBPZEQKZ2K9AR",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "4NA7Y494T4",
+          "termAttributes": {
+            "LeaseContractLength": "1yr",
+            "OfferingClass": "standard",
+            "PurchaseOption": "No Upfront"
+          }
+        }
+      }
+    },
+    "version": "20261215000000"
+  },
+  {
+    "product": {
+      "productFamily": "Compute Instance",
+      "attributes": {
+        "servicecode": "AmazonEC2",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "BoxUsage:t3.medium",
+        "productFamily": "Compute Instance",
+        "instanceType": "t3.medium",
+        "vcpu": "2",
+        "memory": "4 GiB",
+        "operatingSystem": "Linux",
+        "tenancy": "Shared",
+        "preInstalledSw": "NA",
+        "capacitystatus": "Used"
+      },
+      "sku": "NN4EGUUQRWVYP98C"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonEC2",
+    "terms": {
+      "OnDemand": {
+        "NN4EGUUQRWVYP98C.JRTCKXETXF": {
+          "priceDimensions": {
+            "NN4EGUUQRWVYP98C.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "On Demand Linux t3.medium Instance Hour",
+              "appliesTo": [],
+              "rateCode": "NN4EGUUQRWVYP98C.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0416000000"
+              }
+            }
+          },
+          "sku": "NN4EGUUQRWVYP98C",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      },
+      "Reserved": {
+        "NN4EGUUQRWVYP98C.4NA7Y494T4": {
+          "priceDimensions": {
+            "NN4EGUUQRWVYP98C.4NA7Y494T4.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "1 year standard reserved, no upfront",
+              "appliesTo": [],
+              "rateCode": "NN4EGUUQRWVYP98C.4NA7Y494T4.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0261000000"
+              }
+            }
+          },
+          "sku": "NN4EGUUQRWVYP98C",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "4NA7Y494T4",
+          "termAttributes": {
+            "LeaseContractLength": "1yr",
+            "OfferingClass": "standard",
+            "PurchaseOption": "No Upfront"
+          }
+        }
+      }
+    },
+    "version": "20261215000000"
+  },
+  {
+    "product": {
+      "productFamily": "Compute Instance",
+      "attributes": {
+        "servicecode": "AmazonEC2",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "BoxUsage:t3.large",
+        "productFamily": "Compute Instance",
+        "instanceType": "t3.large",
+        "vcpu": "2",
+        "memory": "8 GiB",
+        "operatingSystem": "Linux",
+        "tenancy": "Shared",
+        "preInstalledSw": "NA",
+        "capacitystatus": "Used"
+      },
+      "sku": "HBVJM3Q9S8K6MNPJ"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonEC2",
+    "terms": {
+      "OnDemand": {
+        "HBVJM3Q9S8K6MNPJ.JRTCKXETXF": {
+          "priceDimensions": {
+            "HBVJM3Q9S8K6MNPJ.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "On Demand Linux t3.large Instance Hour",
+              "appliesTo": [],
+              "rateCode": "HBVJM3Q9S8K6MNPJ.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0832000000"
+              }
+            }
+          },
+          "sku": "HBVJM3Q9S8K6MNPJ",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      },
+      "Reserved": {
+        "HBVJM3Q9S8K6MNPJ.4NA7Y494T4": {
+          "priceDimensions": {
+            "HBVJM3Q9S8K6MNPJ.4NA7Y494T4.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "1 year standard reserved, no upfront",
+              "appliesTo": [],
+              "rateCode": "HBVJM3Q9S8K6MNPJ.4NA7Y494T4.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0522000000"
+              }
+            }
+          },
+          "sku": "HBVJM3Q9S8K6MNPJ",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "4NA7Y494T4",
+          "termAttributes": {
+            "LeaseContractLength": "1yr",
+            "OfferingClass": "standard",
+            "PurchaseOption": "No Upfront"
+          }
+        }
+      }
+    },
+    "version": "20261215000000"
+  },
+  {
+    "product": {
+      "productFamily": "Compute Instance",
+      "attributes": {
+        "servicecode": "AmazonEC2",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "BoxUsage:t3.xlarge",
+        "productFamily": "Compute Instance",
+        "instanceType": "t3.xlarge",
+        "vcpu": "4",
+        "memory": "16 GiB",
+        "operatingSystem": "Linux",
+        "tenancy": "Shared",
+        "preInstalledSw": "NA",
+        "capacitystatus": "Used"
+      },
+      "sku": "RUFVJ4KVTVSSSHEU"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonEC2",
+    "terms": {
+      "OnDemand": {
+        "RUFVJ4KVTVSSSHEU.JRTCKXETXF": {
+          "priceDimensions": {
+            "RUFVJ4KVTVSSSHEU.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "On Demand Linux t3.xlarge Instance Hour",
+              "appliesTo": [],
+              "rateCode": "RUFVJ4KVTVSSSHEU.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.1664000000"
+              }
+            }
+          },
+          "sku": "RUFVJ4KVTVSSSHEU",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      },
+      "Reserved": {
+        "RUFVJ4KVTVSSSHEU.4NA7Y494T4": {
+          "priceDimensions": {
+            "RUFVJ4KVTVSSSHEU.4NA7Y494T4.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "1 year standard reserved, no upfront",
+              "appliesTo": [],
+              "rateCode": "RUFVJ4KVTVSSSHEU.4NA7Y494T4.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.1043000000"
+              }
+            }
+          },
+          "sku": "RUFVJ4KVTVSSSHEU",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "4NA7Y494T4",
+          "termAttributes": {
+            "LeaseContractLength": "1yr",
+            "OfferingClass": "standard",
+            "PurchaseOption": "No Upfront"
+          }
+        }
+      }
+    },
+    "version": "20261215000000"
+  },
+  {
+    "product": {
+      "productFamily": "Compute Instance",
+      "attributes": {
+        "servicecode": "AmazonEC2",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "BoxUsage:m5.large",
+        "productFamily": "Compute Instance",
+        "instanceType": "m5.large",
+        "vcpu": "2",
+        "memory": "8 GiB",
+        "operatingSystem": "Linux",
+        "tenancy": "Shared",
+        "preInstalledSw": "NA",
+        "capacitystatus": "Used"
+      },
+      "sku": "6C86BEPQVG73ZGGR"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonEC2",
+    "terms": {
+      "OnDemand": {
+        "6C86BEPQVG73ZGGR.JRTCKXETXF": {
+          "priceDimensions": {
+            "6C86BEPQVG73ZGGR.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "On Demand Linux m5.large Instance Hour",
+              "appliesTo": [],
+              "rateCode": "6C86BEPQVG73ZGGR.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0960000000"
+              }
+            }
+          },
+          "sku": "6C86BEPQVG73ZGGR",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      },
+      "Reserved": {
+        "6C86BEPQVG73ZGGR.4NA7Y494T4": {
+          "priceDimensions": {
+            "6C86BEPQVG73ZGGR.4NA7Y494T4.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "1 year standard reserved, no upfront",
+              "appliesTo": [],
+              "rateCode": "6C86BEPQVG73ZGGR.4NA7Y494T4.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0600000000"
+              }
+            }
+          },
+          "sku": "6C86BEPQVG73ZGGR",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "4NA7Y494T4",
+          "termAttributes": {
+            "LeaseContractLength": "1yr",
+            "OfferingClass": "standard",
+            "PurchaseOption": "No Upfront"
+          }
+        }
+      }
+    },
+    "version": "20261215000000"
+  },
+  {
+    "product": {
+      "productFamily": "Compute Instance",
+      "attributes": {
+        "servicecode": "AmazonEC2",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "BoxUsage:m5.xlarge",
+        "productFamily": "Compute Instance",
+        "instanceType": "m5.xlarge",
+        "vcpu": "4",
+        "memory": "16 GiB",
+        "operatingSystem": "Linux",
+        "tenancy": "Shared",
+        "preInstalledSw": "NA",
+        "capacitystatus": "Used"
+      },
+      "sku": "5G4TA8Z4MUKE6MJB"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonEC2",
+    "terms": {
+      "OnDemand": {
+        "5G4TA8Z4MUKE6MJB.JRTCKXETXF": {
+          "priceDimensions": {
+            "5G4TA8Z4MUKE6MJB.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "On Demand Linux m5.xlarge Instance Hour",
+              "appliesTo": [],
+              "rateCode": "5G4TA8Z4MUKE6MJB.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.1920000000"
+              }
+            }
+          },
+          "sku": "5G4TA8Z4MUKE6MJB",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      },
+      "Reserved": {
+        "5G4TA8Z4MUKE6MJB.4NA7Y494T4": {
+          "priceDimensions": {
+            "5G4TA8Z4MUKE6MJB.4NA7Y494T4.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "1 year standard reserved, no upfront",
+              "appliesTo": [],
+              "rateCode": "5G4TA8Z4MUKE6MJB.4NA7Y494T4.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.1210000000"
+              }
+            }
+          },
+          "sku": "5G4TA8Z4MUKE6MJB",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "4NA7Y494T4",
+          "termAttributes": {
+            "LeaseContractLength": "1yr",
+            "OfferingClass": "standard",
+            "PurchaseOption": "No Upfront"
+          }
+        }
+      }
+    },
+    "version": "20261215000000"
+  },
+  {
+    "product": {
+      "productFamily": "Compute Instance",
+      "attributes": {
+        "servicecode": "AmazonEC2",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "BoxUsage:m5.2xlarge",
+        "productFamily": "Compute Instance",
+        "instanceType": "m5.2xlarge",
+        "vcpu": "8",
+        "memory": "32 GiB",
+        "operatingSystem": "Linux",
+        "tenancy": "Shared",
+        "preInstalledSw": "NA",
+        "capacitystatus": "Used"
+      },
+      "sku": "ZH8KU2QB7FHAJJXW"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonEC2",
+    "terms": {
+      "OnDemand": {
+        "ZH8KU2QB7FHAJJXW.JRTCKXETXF": {
+          "priceDimensions": {
+            "ZH8KU2QB7FHAJJXW.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "On Demand Linux m5.2xlarge Instance Hour",
+              "appliesTo": [],
+              "rateCode": "ZH8KU2QB7FHAJJXW.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.3840000000"
+              }
+            }
+          },
+          "sku": "ZH8KU2QB7FHAJJXW",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      },
+      "Reserved": {
+        "ZH8KU2QB7FHAJJXW.4NA7Y494T4": {
+          "priceDimensions": {
+            "ZH8KU2QB7FHAJJXW.4NA7Y494T4.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "1 year standard reserved, no upfront",
+              "appliesTo": [],
+              "rateCode": "ZH8KU2QB7FHAJJXW.4NA7Y494T4.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.2420000000"
+              }
+            }
+          },
+          "sku": "ZH8KU2QB7FHAJJXW",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "4NA7Y494T4",
+          "termAttributes": {
+            "LeaseContractLength": "1yr",
+            "OfferingClass": "standard",
+            "PurchaseOption": "No Upfront"
+          }
+        }
+      }
+    },
+    "version": "20261215000000"
+  },
+  {
+    "product": {
+      "productFamily": "Compute Instance",
+      "attributes": {
+        "servicecode": "AmazonEC2",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "BoxUsage:c5.large",
+        "productFamily": "Compute Instance",
+        "instanceType": "c5.large",
+        "vcpu": "2",
+        "memory": "4 GiB",
+        "operatingSystem": "Linux",
+        "tenancy": "Shared",
+        "preInstalledSw": "NA",
+        "capacitystatus": "Used"
+      },
+      "sku": "6U6GZ2DN4RFCJ7D9"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonEC2",
+    "terms": {
+      "OnDemand": {
+        "6U6GZ2DN4RFCJ7D9.JRTCKXETXF": {
+          "priceDimensions": {
+            "6U6GZ2DN4RFCJ7D9.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "On Demand Linux c5.large Instance Hour",
+              "appliesTo": [],
+              "rateCode": "6U6GZ2DN4RFCJ7D9.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0850000000"
+              }
+            }
+          },
+          "sku": "6U6GZ2DN4RFCJ7D9",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      },
+      "Reserved": {
+        "6U6GZ2DN4RFCJ7D9.4NA7Y494T4": {
+          "priceDimensions": {
+            "6U6GZ2DN4RFCJ7D9.4NA7Y494T4.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "1 year standard reserved, no upfront",
+              "appliesTo": [],
+              "rateCode": "6U6GZ2DN4RFCJ7D9.4NA7Y494T4.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0540000000"
+              }
+            }
+          },
+          "sku": "6U6GZ2DN4RFCJ7D9",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "4NA7Y494T4",
+          "termAttributes": {
+            "LeaseContractLength": "1yr",
+            "OfferingClass": "standard",
+            "PurchaseOption": "No Upfront"
+          }
+        }
+      }
+    },
+    "version": "20261215000000"
+  },
+  {
+    "product": {
+      "productFamily": "Compute Instance",
+      "attributes": {
+        "servicecode": "AmazonEC2",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "BoxUsage:c5.xlarge",
+        "productFamily": "Compute Instance",
+        "instanceType": "c5.xlarge",
+        "vcpu": "4",
+        "memory": "8 GiB",
+        "operatingSystem": "Linux",
+        "tenancy": "Shared",
+        "preInstalledSw": "NA",
+        "capacitystatus": "Used"
+      },
+      "sku": "35AEEWH98DECPC35"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonEC2",
+    "terms": {
+      "OnDemand": {
+        "35AEEWH98DECPC35.JRTCKXETXF": {
+          "priceDimensions": {
+            "35AEEWH98DECPC35.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "On Demand Linux c5.xlarge Instance Hour",
+              "appliesTo": [],
+              "rateCode": "35AEEWH98DECPC35.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.1700000000"
+              }
+            }
+          },
+          "sku": "35AEEWH98DECPC35",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      },
+      "Reserved": {
+        "35AEEWH98DECPC35.4NA7Y494T4": {
+          "priceDimensions": {
+            "35AEEWH98DECPC35.4NA7Y494T4.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "1 year standard reserved, no upfront",
+              "appliesTo": [],
+              "rateCode": "35AEEWH98DECPC35.4NA7Y494T4.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.1070000000"
+              }
+            }
+          },
+          "sku": "35AEEWH98DECPC35",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "4NA7Y494T4",
+          "termAttributes": {
+            "LeaseContractLength": "1yr",
+            "OfferingClass": "standard",
+            "PurchaseOption": "No Upfront"
+          }
+        }
+      }
+    },
+    "version": "20261215000000"
+  },
+  {
+    "product": {
+      "productFamily": "Compute Instance",
+      "attributes": {
+        "servicecode": "AmazonEC2",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "BoxUsage:r5.large",
+        "productFamily": "Compute Instance",
+        "instanceType": "r5.large",
+        "vcpu": "2",
+        "memory": "16 GiB",
+        "operatingSystem": "Linux",
+        "tenancy": "Shared",
+        "preInstalledSw": "NA",
+        "capacitystatus": "Used"
+      },
+      "sku": "NCTEFNHKJC398BJB"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonEC2",
+    "terms": {
+      "OnDemand": {
+        "NCTEFNHKJC398BJB.JRTCKXETXF": {
+          "priceDimensions": {
+            "NCTEFNHKJC398BJB.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "On Demand Linux r5.large Instance Hour",
+              "appliesTo": [],
+              "rateCode": "NCTEFNHKJC398BJB.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.1260000000"
+              }
+            }
+          },
+          "sku": "NCTEFNHKJC398BJB",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      },
+      "Reserved": {
+        "NCTEFNHKJC398BJB.4NA7Y494T4": {
+          "priceDimensions": {
+            "NCTEFNHKJC398BJB.4NA7Y494T4.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "1 year standard reserved, no upfront",
+              "appliesTo": [],
+              "rateCode": "NCTEFNHKJC398BJB.4NA7Y494T4.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0790000000"
+              }
+            }
+          },
+          "sku": "NCTEFNHKJC398BJB",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "4NA7Y494T4",
+          "termAttributes": {
+            "LeaseContractLength": "1yr",
+            "OfferingClass": "standard",
+            "PurchaseOption": "No Upfront"
+          }
+        }
+      }
+    },
+    "version": "20261215000000"
+  },
+  {
+    "product": {
+      "productFamily": "Storage",
+      "attributes": {
+        "servicecode": "AmazonEC2",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "EBS:VolumeUsage.gp3",
+        "productFamily": "Storage",
+        "volumeApiName": "gp3"
+      },
+      "sku": "JG3KUJMBRGHV3N8G"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonEC2",
+    "terms": {
+      "OnDemand": {
+        "JG3KUJMBRGHV3N8G.JRTCKXETXF": {
+          "priceDimensions": {
+            "JG3KUJMBRGHV3N8G.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "GB-Mo",
+              "endRange": "Inf",
+              "description": "General Purpose (gp3) provisioned storage",
+              "appliesTo": [],
+              "rateCode": "JG3KUJMBRGHV3N8G.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0800000000"
+              }
+            }
+          },
+          "sku": "JG3KUJMBRGHV3N8G",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      }
+    },
+    "version": "20261215000000"
+  },
+  {
+    "product": {
+      "productFamily": "Storage Snapshot",
+      "attributes": {
+        "servicecode": "AmazonEC2",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "EBS:SnapshotUsage",
+        "productFamily": "Storage Snapshot",
+        "group": "ebs-snapshot"
+      },
+      "sku": "7U7TWP44UP36AT3R"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonEC2",
+    "terms": {
+      "OnDemand": {
+        "7U7TWP44UP36AT3R.JRTCKXETXF": {
+          "priceDimensions": {
+            "7U7TWP44UP36AT3R.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "GB-Mo",
+              "endRange": "Inf",
+              "description": "EBS snapshot data stored",
+              "appliesTo": [],
+              "rateCode": "7U7TWP44UP36AT3R.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0500000000"
+              }
+            }
+          },
+          "sku": "7U7TWP44UP36AT3R",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      }
+    },
+    "version": "20261215000000"
+  }
+]

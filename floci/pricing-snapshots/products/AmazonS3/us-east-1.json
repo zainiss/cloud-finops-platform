@@ -1,0 +1,248 @@
+[
+  {
+    "product": {
+      "productFamily": "Storage",
+      "attributes": {
+        "servicecode": "AmazonS3",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "TimedStorage-ByteHrs",
+        "productFamily": "Storage",
+        "storageClass": "Standard"
+      },
+      "sku": "WP9ANXZGBYYSGJEA"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonS3",
+    "terms": {
+      "OnDemand": {
+        "WP9ANXZGBYYSGJEA.JRTCKXETXF": {
+          "priceDimensions": {
+            "WP9ANXZGBYYSGJEA.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "GB-Mo",
+              "endRange": "Inf",
+              "description": "S3 Standard first 50 TB per month",
+              "appliesTo": [],
+              "rateCode": "WP9ANXZGBYYSGJEA.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0230000000"
+              }
+            }
+          },
+          "sku": "WP9ANXZGBYYSGJEA",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      }
+    },
+    "version": "20261215000000"
+  },
+  {
+    "product": {
+      "productFamily": "Storage",
+      "attributes": {
+        "servicecode": "AmazonS3",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "TimedStorage-SIA-ByteHrs",
+        "productFamily": "Storage",
+        "storageClass": "Standard-IA"
+      },
+      "sku": "379GYJUQ5WFBUYGM"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonS3",
+    "terms": {
+      "OnDemand": {
+        "379GYJUQ5WFBUYGM.JRTCKXETXF": {
+          "priceDimensions": {
+            "379GYJUQ5WFBUYGM.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "GB-Mo",
+              "endRange": "Inf",
+              "description": "S3 Standard-Infrequent Access",
+              "appliesTo": [],
+              "rateCode": "379GYJUQ5WFBUYGM.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0125000000"
+              }
+            }
+          },
+          "sku": "379GYJUQ5WFBUYGM",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      }
+    },
+    "version": "20261215000000"
+  },
+  {
+    "product": {
+      "productFamily": "Storage",
+      "attributes": {
+        "servicecode": "AmazonS3",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "TimedStorage-ZIA-ByteHrs",
+        "productFamily": "Storage",
+        "storageClass": "One Zone-IA"
+      },
+      "sku": "KRY2B57FKTA8GJW7"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonS3",
+    "terms": {
+      "OnDemand": {
+        "KRY2B57FKTA8GJW7.JRTCKXETXF": {
+          "priceDimensions": {
+            "KRY2B57FKTA8GJW7.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "GB-Mo",
+              "endRange": "Inf",
+              "description": "S3 One Zone-Infrequent Access",
+              "appliesTo": [],
+              "rateCode": "KRY2B57FKTA8GJW7.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0100000000"
+              }
+            }
+          },
+          "sku": "KRY2B57FKTA8GJW7",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      }
+    },
+    "version": "20261215000000"
+  },
+  {
+    "product": {
+      "productFamily": "Storage",
+      "attributes": {
+        "servicecode": "AmazonS3",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "TimedStorage-GIR-ByteHrs",
+        "productFamily": "Storage",
+        "storageClass": "Glacier Instant Retrieval"
+      },
+      "sku": "NMJQ7TNW84EMBGZM"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonS3",
+    "terms": {
+      "OnDemand": {
+        "NMJQ7TNW84EMBGZM.JRTCKXETXF": {
+          "priceDimensions": {
+            "NMJQ7TNW84EMBGZM.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "GB-Mo",
+              "endRange": "Inf",
+              "description": "S3 Glacier Instant Retrieval",
+              "appliesTo": [],
+              "rateCode": "NMJQ7TNW84EMBGZM.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0040000000"
+              }
+            }
+          },
+          "sku": "NMJQ7TNW84EMBGZM",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      }
+    },
+    "version": "20261215000000"
+  },
+  {
+    "product": {
+      "productFamily": "Storage",
+      "attributes": {
+        "servicecode": "AmazonS3",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "TimedStorage-GlacierByteHrs",
+        "productFamily": "Storage",
+        "storageClass": "Glacier Flexible Retrieval"
+      },
+      "sku": "ZGASJWMFVH7NM8RK"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonS3",
+    "terms": {
+      "OnDemand": {
+        "ZGASJWMFVH7NM8RK.JRTCKXETXF": {
+          "priceDimensions": {
+            "ZGASJWMFVH7NM8RK.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "GB-Mo",
+              "endRange": "Inf",
+              "description": "S3 Glacier Flexible Retrieval",
+              "appliesTo": [],
+              "rateCode": "ZGASJWMFVH7NM8RK.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0036000000"
+              }
+            }
+          },
+          "sku": "ZGASJWMFVH7NM8RK",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      }
+    },
+    "version": "20261215000000"
+  },
+  {
+    "product": {
+      "productFamily": "Storage",
+      "attributes": {
+        "servicecode": "AmazonS3",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "TimedStorage-INT-DAA-ByteHrs",
+        "productFamily": "Storage",
+        "storageClass": "Deep Archive (Intelligent-Tiering tier)"
+      },
+      "sku": "82TFRVR9729PGTNP"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonS3",
+    "terms": {
+      "OnDemand": {
+        "82TFRVR9729PGTNP.JRTCKXETXF": {
+          "priceDimensions": {
+            "82TFRVR9729PGTNP.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "GB-Mo",
+              "endRange": "Inf",
+              "description": "Intelligent-Tiering Deep Archive Access tier",
+              "appliesTo": [],
+              "rateCode": "82TFRVR9729PGTNP.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0009900000"
+              }
+            }
+          },
+          "sku": "82TFRVR9729PGTNP",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      }
+    },
+    "version": "20261215000000"
+  }
+]

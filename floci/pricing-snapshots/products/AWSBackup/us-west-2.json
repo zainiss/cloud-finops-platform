@@ -1,0 +1,43 @@
+[
+  {
+    "product": {
+      "productFamily": "AWS Backup Storage",
+      "attributes": {
+        "servicecode": "AWSBackup",
+        "location": "US West (Oregon)",
+        "locationType": "AWS Region",
+        "regionCode": "us-west-2",
+        "usagetype": "USW2-WarmStorage-ByteHrs-S3",
+        "productFamily": "AWS Backup Storage",
+        "group": "s3-warm-backup"
+      },
+      "sku": "TTFHUXMUM62ZHDFZ"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AWSBackup",
+    "terms": {
+      "OnDemand": {
+        "TTFHUXMUM62ZHDFZ.JRTCKXETXF": {
+          "priceDimensions": {
+            "TTFHUXMUM62ZHDFZ.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "GB-Mo",
+              "endRange": "Inf",
+              "description": "Warm backup storage for S3",
+              "appliesTo": [],
+              "rateCode": "TTFHUXMUM62ZHDFZ.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0500000000"
+              }
+            }
+          },
+          "sku": "TTFHUXMUM62ZHDFZ",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      }
+    },
+    "version": "20261215000000"
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "Value": "read-request-units"
+  },
+  {
+    "Value": "storage"
+  },
+  {
+    "Value": "write-request-units"
+  }
+]

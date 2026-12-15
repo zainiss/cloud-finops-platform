@@ -1,0 +1,20 @@
+[
+  {
+    "Value": "Deep Archive (Intelligent-Tiering tier)"
+  },
+  {
+    "Value": "Glacier Flexible Retrieval"
+  },
+  {
+    "Value": "Glacier Instant Retrieval"
+  },
+  {
+    "Value": "One Zone-IA"
+  },
+  {
+    "Value": "Standard"
+  },
+  {
+    "Value": "Standard-IA"
+  }
+]

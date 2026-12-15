@@ -1,0 +1,11 @@
+[
+  {
+    "Value": "dynamodb-cold-backup"
+  },
+  {
+    "Value": "dynamodb-warm-backup"
+  },
+  {
+    "Value": "s3-warm-backup"
+  }
+]

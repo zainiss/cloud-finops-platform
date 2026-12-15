@@ -1,0 +1,43 @@
+[
+  {
+    "product": {
+      "productFamily": "Storage",
+      "attributes": {
+        "servicecode": "AmazonS3",
+        "location": "Canada (Central)",
+        "locationType": "AWS Region",
+        "regionCode": "ca-central-1",
+        "usagetype": "CAN1-TimedStorage-ByteHrs",
+        "productFamily": "Storage",
+        "storageClass": "Standard"
+      },
+      "sku": "9MDYGCA9S4SXXTJF"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonS3",
+    "terms": {
+      "OnDemand": {
+        "9MDYGCA9S4SXXTJF.JRTCKXETXF": {
+          "priceDimensions": {
+            "9MDYGCA9S4SXXTJF.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "GB-Mo",
+              "endRange": "Inf",
+              "description": "S3 Standard first 50 TB per month",
+              "appliesTo": [],
+              "rateCode": "9MDYGCA9S4SXXTJF.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0250000000"
+              }
+            }
+          },
+          "sku": "9MDYGCA9S4SXXTJF",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      }
+    },
+    "version": "20261215000000"
+  }
+]

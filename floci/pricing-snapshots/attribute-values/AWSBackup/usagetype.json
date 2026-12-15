@@ -1,0 +1,14 @@
+[
+  {
+    "Value": "USE1-ColdStorage-ByteHrs-DynamoDB"
+  },
+  {
+    "Value": "USE1-WarmStorage-ByteHrs-DynamoDB"
+  },
+  {
+    "Value": "USE1-WarmStorage-ByteHrs-S3"
+  },
+  {
+    "Value": "USW2-WarmStorage-ByteHrs-S3"
+  }
+]

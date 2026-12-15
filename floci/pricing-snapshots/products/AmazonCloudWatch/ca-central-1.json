@@ -1,0 +1,43 @@
+[
+  {
+    "product": {
+      "productFamily": "Data Payload",
+      "attributes": {
+        "servicecode": "AmazonCloudWatch",
+        "location": "Canada (Central)",
+        "locationType": "AWS Region",
+        "regionCode": "ca-central-1",
+        "usagetype": "CAN1-DataProcessing-Bytes",
+        "productFamily": "Data Payload",
+        "group": "log-ingestion"
+      },
+      "sku": "TDKFZS2JHWZ5G8X2"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonCloudWatch",
+    "terms": {
+      "OnDemand": {
+        "TDKFZS2JHWZ5G8X2.JRTCKXETXF": {
+          "priceDimensions": {
+            "TDKFZS2JHWZ5G8X2.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "GB",
+              "endRange": "Inf",
+              "description": "Custom log data ingested (Standard class)",
+              "appliesTo": [],
+              "rateCode": "TDKFZS2JHWZ5G8X2.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.5500000000"
+              }
+            }
+          },
+          "sku": "TDKFZS2JHWZ5G8X2",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      }
+    },
+    "version": "20261215000000"
+  }
+]

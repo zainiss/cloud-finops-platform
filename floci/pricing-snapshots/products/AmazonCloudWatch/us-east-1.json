@@ -1,0 +1,84 @@
+[
+  {
+    "product": {
+      "productFamily": "Metric",
+      "attributes": {
+        "servicecode": "AmazonCloudWatch",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "CW:MetricMonitorUsage",
+        "productFamily": "Metric",
+        "group": "custom-metrics"
+      },
+      "sku": "KG586CTNGQ4VRZKZ"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonCloudWatch",
+    "terms": {
+      "OnDemand": {
+        "KG586CTNGQ4VRZKZ.JRTCKXETXF": {
+          "priceDimensions": {
+            "KG586CTNGQ4VRZKZ.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "Metrics",
+              "endRange": "Inf",
+              "description": "Custom metrics first 10000 per month",
+              "appliesTo": [],
+              "rateCode": "KG586CTNGQ4VRZKZ.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.3000000000"
+              }
+            }
+          },
+          "sku": "KG586CTNGQ4VRZKZ",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      }
+    },
+    "version": "20261215000000"
+  },
+  {
+    "product": {
+      "productFamily": "Data Payload",
+      "attributes": {
+        "servicecode": "AmazonCloudWatch",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "DataProcessing-Bytes",
+        "productFamily": "Data Payload",
+        "group": "log-ingestion"
+      },
+      "sku": "96K55R2PV3ZZZ3AM"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonCloudWatch",
+    "terms": {
+      "OnDemand": {
+        "96K55R2PV3ZZZ3AM.JRTCKXETXF": {
+          "priceDimensions": {
+            "96K55R2PV3ZZZ3AM.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "GB",
+              "endRange": "Inf",
+              "description": "Custom log data ingested (Standard class)",
+              "appliesTo": [],
+              "rateCode": "96K55R2PV3ZZZ3AM.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.5000000000"
+              }
+            }
+          },
+          "sku": "96K55R2PV3ZZZ3AM",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      }
+    },
+    "version": "20261215000000"
+  }
+]

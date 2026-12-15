@@ -1,0 +1,50 @@
+service_code,region_code,sku,product_family,usage_type,resource_key,vcpu,memory,unit,price_usd,ri_1yr_no_upfront_usd,description
+AmazonEC2,us-east-1,CRAJUW7BTXFMT2UJ,Compute Instance,BoxUsage:t3.micro,t3.micro,2,1 GiB,Hrs,0.0104,0.0065,On Demand Linux t3.micro Instance Hour
+AmazonEC2,us-east-1,QA3NBPZEQKZ2K9AR,Compute Instance,BoxUsage:t3.small,t3.small,2,2 GiB,Hrs,0.0208,0.0130,On Demand Linux t3.small Instance Hour
+AmazonEC2,us-east-1,NN4EGUUQRWVYP98C,Compute Instance,BoxUsage:t3.medium,t3.medium,2,4 GiB,Hrs,0.0416,0.0261,On Demand Linux t3.medium Instance Hour
+AmazonEC2,us-east-1,HBVJM3Q9S8K6MNPJ,Compute Instance,BoxUsage:t3.large,t3.large,2,8 GiB,Hrs,0.0832,0.0522,On Demand Linux t3.large Instance Hour
+AmazonEC2,us-east-1,RUFVJ4KVTVSSSHEU,Compute Instance,BoxUsage:t3.xlarge,t3.xlarge,4,16 GiB,Hrs,0.1664,0.1043,On Demand Linux t3.xlarge Instance Hour
+AmazonEC2,us-east-1,6C86BEPQVG73ZGGR,Compute Instance,BoxUsage:m5.large,m5.large,2,8 GiB,Hrs,0.096,0.0600,On Demand Linux m5.large Instance Hour
+AmazonEC2,us-east-1,5G4TA8Z4MUKE6MJB,Compute Instance,BoxUsage:m5.xlarge,m5.xlarge,4,16 GiB,Hrs,0.192,0.1210,On Demand Linux m5.xlarge Instance Hour
+AmazonEC2,us-east-1,ZH8KU2QB7FHAJJXW,Compute Instance,BoxUsage:m5.2xlarge,m5.2xlarge,8,32 GiB,Hrs,0.384,0.2420,On Demand Linux m5.2xlarge Instance Hour
+AmazonEC2,us-east-1,6U6GZ2DN4RFCJ7D9,Compute Instance,BoxUsage:c5.large,c5.large,2,4 GiB,Hrs,0.085,0.0540,On Demand Linux c5.large Instance Hour
+AmazonEC2,us-east-1,35AEEWH98DECPC35,Compute Instance,BoxUsage:c5.xlarge,c5.xlarge,4,8 GiB,Hrs,0.17,0.1070,On Demand Linux c5.xlarge Instance Hour
+AmazonEC2,us-east-1,NCTEFNHKJC398BJB,Compute Instance,BoxUsage:r5.large,r5.large,2,16 GiB,Hrs,0.126,0.0790,On Demand Linux r5.large Instance Hour
+AmazonEC2,ca-central-1,GXAPN94K3KV7P7UY,Compute Instance,CAN1-BoxUsage:t3.medium,t3.medium,2,4 GiB,Hrs,0.0464,0.0292,On Demand Linux t3.medium Instance Hour
+AmazonEC2,us-east-1,JG3KUJMBRGHV3N8G,Storage,EBS:VolumeUsage.gp3,gp3,,,GB-Mo,0.08,,General Purpose (gp3) provisioned storage
+AmazonEC2,us-east-1,7U7TWP44UP36AT3R,Storage Snapshot,EBS:SnapshotUsage,ebs-snapshot,,,GB-Mo,0.05,,EBS snapshot data stored
+AmazonEC2,us-west-2,CNYETXBBP73CTYPG,Storage Snapshot,USW2-EBS:SnapshotUsage,ebs-snapshot,,,GB-Mo,0.05,,EBS snapshot data stored
+AmazonRDS,us-east-1,AXC2TYPWXFK88MVY,Database Instance,InstanceUsage:db.t3.micro,db.t3.micro,2,1 GiB,Hrs,0.017,0.0120,MySQL Single-AZ db.t3.micro instance hour
+AmazonRDS,us-east-1,JS6E2TQ5Z5Y3GBYT,Database Instance,InstanceUsage:db.t3.small,db.t3.small,2,2 GiB,Hrs,0.034,0.0239,MySQL Single-AZ db.t3.small instance hour
+AmazonRDS,us-east-1,TSK7J2Y3CBVXPUQ2,Database Instance,InstanceUsage:db.t3.medium,db.t3.medium,2,4 GiB,Hrs,0.068,0.0478,MySQL Single-AZ db.t3.medium instance hour
+AmazonRDS,us-east-1,8M69JFENFPCVW9UF,Database Instance,InstanceUsage:db.t3.large,db.t3.large,2,8 GiB,Hrs,0.136,0.0957,MySQL Single-AZ db.t3.large instance hour
+AmazonRDS,us-east-1,C86H957YE4QF4727,Database Instance,InstanceUsage:db.m5.large,db.m5.large,2,8 GiB,Hrs,0.171,0.1095,MySQL Single-AZ db.m5.large instance hour
+AmazonRDS,us-east-1,K5RAM3RE2W7U73JS,Database Instance,InstanceUsage:db.r5.large,db.r5.large,2,16 GiB,Hrs,0.24,0.1386,MySQL Single-AZ db.r5.large instance hour
+AmazonRDS,us-east-1,H4R2WBBMX6VRJG4S,Database Storage,RDS:GP3-Storage,rds-gp3,,,GB-Mo,0.115,,Provisioned GP3 storage running MySQL
+AmazonS3,us-east-1,WP9ANXZGBYYSGJEA,Storage,TimedStorage-ByteHrs,Standard,,,GB-Mo,0.023,,S3 Standard first 50 TB per month
+AmazonS3,us-east-1,379GYJUQ5WFBUYGM,Storage,TimedStorage-SIA-ByteHrs,Standard-IA,,,GB-Mo,0.0125,,S3 Standard-Infrequent Access
+AmazonS3,us-east-1,KRY2B57FKTA8GJW7,Storage,TimedStorage-ZIA-ByteHrs,One Zone-IA,,,GB-Mo,0.01,,S3 One Zone-Infrequent Access
+AmazonS3,us-east-1,NMJQ7TNW84EMBGZM,Storage,TimedStorage-GIR-ByteHrs,Glacier Instant Retrieval,,,GB-Mo,0.004,,S3 Glacier Instant Retrieval
+AmazonS3,us-east-1,ZGASJWMFVH7NM8RK,Storage,TimedStorage-GlacierByteHrs,Glacier Flexible Retrieval,,,GB-Mo,0.0036,,S3 Glacier Flexible Retrieval
+AmazonS3,us-east-1,82TFRVR9729PGTNP,Storage,TimedStorage-INT-DAA-ByteHrs,Deep Archive (Intelligent-Tiering tier),,,GB-Mo,0.00099,,Intelligent-Tiering Deep Archive Access tier
+AmazonS3,ca-central-1,9MDYGCA9S4SXXTJF,Storage,CAN1-TimedStorage-ByteHrs,Standard,,,GB-Mo,0.025,,S3 Standard first 50 TB per month
+AWSLambda,us-east-1,GU2ZS9HVP6QTQ7KE,Serverless,Request,requests,,,Requests,0.0000002,,Lambda requests ($0.20 per 1M)
+AWSLambda,us-east-1,TG3M4CAGBA3NYQBH,Serverless,Lambda-GB-Second,gb-seconds,,,Lambda-GB-Second,0.0000166667,,Lambda compute duration first tier
+AWSLambda,ca-central-1,XM5KDGVKY9KYJWCG,Serverless,CAN1-Request,requests,,,Requests,0.0000002,,Lambda requests ($0.20 per 1M)
+AWSLambda,ca-central-1,KS26AK5FJMDYPXSF,Serverless,CAN1-Lambda-GB-Second,gb-seconds,,,Lambda-GB-Second,0.0000166667,,Lambda compute duration first tier
+AmazonDynamoDB,us-east-1,4W4ZMC46EHE8XTTZ,Amazon DynamoDB PayPerRequest Throughput,ReadRequestUnits,read-request-units,,,ReadRequestUnits,0.000000125,,On-demand read request units ($0.125 per 1M)
+AmazonDynamoDB,us-east-1,FGXVD96DKJMUASY3,Amazon DynamoDB PayPerRequest Throughput,WriteRequestUnits,write-request-units,,,WriteRequestUnits,0.000000625,,On-demand write request units ($0.625 per 1M)
+AmazonDynamoDB,us-east-1,F3E2EDSYC6ZNW7XP,Database Storage,TimedStorage-ByteHrs,storage,,,GB-Mo,0.25,,Table storage beyond the first 25 free GB-months
+AmazonDynamoDB,ca-central-1,PM9QE73AGC2H489Q,Amazon DynamoDB PayPerRequest Throughput,CAN1-ReadRequestUnits,read-request-units,,,ReadRequestUnits,0.0000001375,,On-demand read request units
+AmazonDynamoDB,ca-central-1,EQQDTPXM3BAM6K38,Amazon DynamoDB PayPerRequest Throughput,CAN1-WriteRequestUnits,write-request-units,,,WriteRequestUnits,0.0000006875,,On-demand write request units
+AmazonDynamoDB,ca-central-1,XMP22N56QV3R5RHW,Database Storage,CAN1-TimedStorage-ByteHrs,storage,,,GB-Mo,0.275,,Table storage beyond the first 25 free GB-months
+AWSELB,us-east-1,37CUWUT8GSNQEPUV,Load Balancer-Application,LoadBalancerUsage,alb-hours,,,Hrs,0.0225,,Application Load Balancer hour
+AWSELB,us-east-1,P2XGEJ8N3KU52WA8,Load Balancer-Application,LCUUsage,alb-lcu,,,LCU-Hrs,0.008,,Application Load Balancer capacity unit hour
+AmazonAthena,us-east-1,B6WHE3FUNCDQVVX4,Athena Queries,USE1-DataScannedInTB,data-scanned,,,Terabytes,5.0,,Data scanned by queries
+AmazonCloudWatch,us-east-1,KG586CTNGQ4VRZKZ,Metric,CW:MetricMonitorUsage,custom-metrics,,,Metrics,0.30,,Custom metrics first 10000 per month
+AmazonCloudWatch,us-east-1,96K55R2PV3ZZZ3AM,Data Payload,DataProcessing-Bytes,log-ingestion,,,GB,0.50,,Custom log data ingested (Standard class)
+AmazonCloudWatch,ca-central-1,TDKFZS2JHWZ5G8X2,Data Payload,CAN1-DataProcessing-Bytes,log-ingestion,,,GB,0.55,,Custom log data ingested (Standard class)
+AWSBackup,us-east-1,TQA3GRWUJEG8JJR9,AWS Backup Storage,USE1-WarmStorage-ByteHrs-S3,s3-warm-backup,,,GB-Mo,0.05,,Warm backup storage for S3
+AWSBackup,us-east-1,BDA88AFG62QJEG2F,AWS Backup Storage,USE1-WarmStorage-ByteHrs-DynamoDB,dynamodb-warm-backup,,,GB-Mo,0.10,,Warm backup storage for DynamoDB
+AWSBackup,us-east-1,79MGFBKNXH2RPMUR,AWS Backup Storage,USE1-ColdStorage-ByteHrs-DynamoDB,dynamodb-cold-backup,,,GB-Mo,0.03,,Cold backup storage for DynamoDB
+AWSBackup,us-west-2,TTFHUXMUM62ZHDFZ,AWS Backup Storage,USW2-WarmStorage-ByteHrs-S3,s3-warm-backup,,,GB-Mo,0.05,,Warm backup storage for S3

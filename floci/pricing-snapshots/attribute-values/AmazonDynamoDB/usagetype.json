@@ -1,0 +1,20 @@
+[
+  {
+    "Value": "CAN1-ReadRequestUnits"
+  },
+  {
+    "Value": "CAN1-TimedStorage-ByteHrs"
+  },
+  {
+    "Value": "CAN1-WriteRequestUnits"
+  },
+  {
+    "Value": "ReadRequestUnits"
+  },
+  {
+    "Value": "TimedStorage-ByteHrs"
+  },
+  {
+    "Value": "WriteRequestUnits"
+  }
+]

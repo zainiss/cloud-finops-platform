@@ -1,0 +1,84 @@
+[
+  {
+    "product": {
+      "productFamily": "Serverless",
+      "attributes": {
+        "servicecode": "AWSLambda",
+        "location": "Canada (Central)",
+        "locationType": "AWS Region",
+        "regionCode": "ca-central-1",
+        "usagetype": "CAN1-Request",
+        "productFamily": "Serverless",
+        "group": "requests"
+      },
+      "sku": "XM5KDGVKY9KYJWCG"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AWSLambda",
+    "terms": {
+      "OnDemand": {
+        "XM5KDGVKY9KYJWCG.JRTCKXETXF": {
+          "priceDimensions": {
+            "XM5KDGVKY9KYJWCG.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "Requests",
+              "endRange": "Inf",
+              "description": "Lambda requests ($0.20 per 1M)",
+              "appliesTo": [],
+              "rateCode": "XM5KDGVKY9KYJWCG.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0000002000"
+              }
+            }
+          },
+          "sku": "XM5KDGVKY9KYJWCG",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      }
+    },
+    "version": "20261215000000"
+  },
+  {
+    "product": {
+      "productFamily": "Serverless",
+      "attributes": {
+        "servicecode": "AWSLambda",
+        "location": "Canada (Central)",
+        "locationType": "AWS Region",
+        "regionCode": "ca-central-1",
+        "usagetype": "CAN1-Lambda-GB-Second",
+        "productFamily": "Serverless",
+        "group": "gb-seconds"
+      },
+      "sku": "KS26AK5FJMDYPXSF"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AWSLambda",
+    "terms": {
+      "OnDemand": {
+        "KS26AK5FJMDYPXSF.JRTCKXETXF": {
+          "priceDimensions": {
+            "KS26AK5FJMDYPXSF.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "Lambda-GB-Second",
+              "endRange": "Inf",
+              "description": "Lambda compute duration first tier",
+              "appliesTo": [],
+              "rateCode": "KS26AK5FJMDYPXSF.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0000166667"
+              }
+            }
+          },
+          "sku": "KS26AK5FJMDYPXSF",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      }
+    },
+    "version": "20261215000000"
+  }
+]

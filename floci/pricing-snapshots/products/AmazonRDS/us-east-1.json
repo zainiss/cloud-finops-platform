@@ -1,0 +1,463 @@
+[
+  {
+    "product": {
+      "productFamily": "Database Instance",
+      "attributes": {
+        "servicecode": "AmazonRDS",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "InstanceUsage:db.t3.micro",
+        "productFamily": "Database Instance",
+        "instanceType": "db.t3.micro",
+        "vcpu": "2",
+        "memory": "1 GiB",
+        "databaseEngine": "MySQL",
+        "deploymentOption": "Single-AZ"
+      },
+      "sku": "AXC2TYPWXFK88MVY"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonRDS",
+    "terms": {
+      "OnDemand": {
+        "AXC2TYPWXFK88MVY.JRTCKXETXF": {
+          "priceDimensions": {
+            "AXC2TYPWXFK88MVY.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "MySQL Single-AZ db.t3.micro instance hour",
+              "appliesTo": [],
+              "rateCode": "AXC2TYPWXFK88MVY.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0170000000"
+              }
+            }
+          },
+          "sku": "AXC2TYPWXFK88MVY",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      },
+      "Reserved": {
+        "AXC2TYPWXFK88MVY.4NA7Y494T4": {
+          "priceDimensions": {
+            "AXC2TYPWXFK88MVY.4NA7Y494T4.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "1 year standard reserved, no upfront",
+              "appliesTo": [],
+              "rateCode": "AXC2TYPWXFK88MVY.4NA7Y494T4.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0120000000"
+              }
+            }
+          },
+          "sku": "AXC2TYPWXFK88MVY",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "4NA7Y494T4",
+          "termAttributes": {
+            "LeaseContractLength": "1yr",
+            "OfferingClass": "standard",
+            "PurchaseOption": "No Upfront"
+          }
+        }
+      }
+    },
+    "version": "20261215000000"
+  },
+  {
+    "product": {
+      "productFamily": "Database Instance",
+      "attributes": {
+        "servicecode": "AmazonRDS",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "InstanceUsage:db.t3.small",
+        "productFamily": "Database Instance",
+        "instanceType": "db.t3.small",
+        "vcpu": "2",
+        "memory": "2 GiB",
+        "databaseEngine": "MySQL",
+        "deploymentOption": "Single-AZ"
+      },
+      "sku": "JS6E2TQ5Z5Y3GBYT"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonRDS",
+    "terms": {
+      "OnDemand": {
+        "JS6E2TQ5Z5Y3GBYT.JRTCKXETXF": {
+          "priceDimensions": {
+            "JS6E2TQ5Z5Y3GBYT.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "MySQL Single-AZ db.t3.small instance hour",
+              "appliesTo": [],
+              "rateCode": "JS6E2TQ5Z5Y3GBYT.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0340000000"
+              }
+            }
+          },
+          "sku": "JS6E2TQ5Z5Y3GBYT",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      },
+      "Reserved": {
+        "JS6E2TQ5Z5Y3GBYT.4NA7Y494T4": {
+          "priceDimensions": {
+            "JS6E2TQ5Z5Y3GBYT.4NA7Y494T4.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "1 year standard reserved, no upfront",
+              "appliesTo": [],
+              "rateCode": "JS6E2TQ5Z5Y3GBYT.4NA7Y494T4.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0239000000"
+              }
+            }
+          },
+          "sku": "JS6E2TQ5Z5Y3GBYT",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "4NA7Y494T4",
+          "termAttributes": {
+            "LeaseContractLength": "1yr",
+            "OfferingClass": "standard",
+            "PurchaseOption": "No Upfront"
+          }
+        }
+      }
+    },
+    "version": "20261215000000"
+  },
+  {
+    "product": {
+      "productFamily": "Database Instance",
+      "attributes": {
+        "servicecode": "AmazonRDS",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "InstanceUsage:db.t3.medium",
+        "productFamily": "Database Instance",
+        "instanceType": "db.t3.medium",
+        "vcpu": "2",
+        "memory": "4 GiB",
+        "databaseEngine": "MySQL",
+        "deploymentOption": "Single-AZ"
+      },
+      "sku": "TSK7J2Y3CBVXPUQ2"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonRDS",
+    "terms": {
+      "OnDemand": {
+        "TSK7J2Y3CBVXPUQ2.JRTCKXETXF": {
+          "priceDimensions": {
+            "TSK7J2Y3CBVXPUQ2.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "MySQL Single-AZ db.t3.medium instance hour",
+              "appliesTo": [],
+              "rateCode": "TSK7J2Y3CBVXPUQ2.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0680000000"
+              }
+            }
+          },
+          "sku": "TSK7J2Y3CBVXPUQ2",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      },
+      "Reserved": {
+        "TSK7J2Y3CBVXPUQ2.4NA7Y494T4": {
+          "priceDimensions": {
+            "TSK7J2Y3CBVXPUQ2.4NA7Y494T4.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "1 year standard reserved, no upfront",
+              "appliesTo": [],
+              "rateCode": "TSK7J2Y3CBVXPUQ2.4NA7Y494T4.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0478000000"
+              }
+            }
+          },
+          "sku": "TSK7J2Y3CBVXPUQ2",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "4NA7Y494T4",
+          "termAttributes": {
+            "LeaseContractLength": "1yr",
+            "OfferingClass": "standard",
+            "PurchaseOption": "No Upfront"
+          }
+        }
+      }
+    },
+    "version": "20261215000000"
+  },
+  {
+    "product": {
+      "productFamily": "Database Instance",
+      "attributes": {
+        "servicecode": "AmazonRDS",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "InstanceUsage:db.t3.large",
+        "productFamily": "Database Instance",
+        "instanceType": "db.t3.large",
+        "vcpu": "2",
+        "memory": "8 GiB",
+        "databaseEngine": "MySQL",
+        "deploymentOption": "Single-AZ"
+      },
+      "sku": "8M69JFENFPCVW9UF"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonRDS",
+    "terms": {
+      "OnDemand": {
+        "8M69JFENFPCVW9UF.JRTCKXETXF": {
+          "priceDimensions": {
+            "8M69JFENFPCVW9UF.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "MySQL Single-AZ db.t3.large instance hour",
+              "appliesTo": [],
+              "rateCode": "8M69JFENFPCVW9UF.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.1360000000"
+              }
+            }
+          },
+          "sku": "8M69JFENFPCVW9UF",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      },
+      "Reserved": {
+        "8M69JFENFPCVW9UF.4NA7Y494T4": {
+          "priceDimensions": {
+            "8M69JFENFPCVW9UF.4NA7Y494T4.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "1 year standard reserved, no upfront",
+              "appliesTo": [],
+              "rateCode": "8M69JFENFPCVW9UF.4NA7Y494T4.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0957000000"
+              }
+            }
+          },
+          "sku": "8M69JFENFPCVW9UF",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "4NA7Y494T4",
+          "termAttributes": {
+            "LeaseContractLength": "1yr",
+            "OfferingClass": "standard",
+            "PurchaseOption": "No Upfront"
+          }
+        }
+      }
+    },
+    "version": "20261215000000"
+  },
+  {
+    "product": {
+      "productFamily": "Database Instance",
+      "attributes": {
+        "servicecode": "AmazonRDS",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "InstanceUsage:db.m5.large",
+        "productFamily": "Database Instance",
+        "instanceType": "db.m5.large",
+        "vcpu": "2",
+        "memory": "8 GiB",
+        "databaseEngine": "MySQL",
+        "deploymentOption": "Single-AZ"
+      },
+      "sku": "C86H957YE4QF4727"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonRDS",
+    "terms": {
+      "OnDemand": {
+        "C86H957YE4QF4727.JRTCKXETXF": {
+          "priceDimensions": {
+            "C86H957YE4QF4727.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "MySQL Single-AZ db.m5.large instance hour",
+              "appliesTo": [],
+              "rateCode": "C86H957YE4QF4727.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.1710000000"
+              }
+            }
+          },
+          "sku": "C86H957YE4QF4727",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      },
+      "Reserved": {
+        "C86H957YE4QF4727.4NA7Y494T4": {
+          "priceDimensions": {
+            "C86H957YE4QF4727.4NA7Y494T4.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "1 year standard reserved, no upfront",
+              "appliesTo": [],
+              "rateCode": "C86H957YE4QF4727.4NA7Y494T4.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.1095000000"
+              }
+            }
+          },
+          "sku": "C86H957YE4QF4727",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "4NA7Y494T4",
+          "termAttributes": {
+            "LeaseContractLength": "1yr",
+            "OfferingClass": "standard",
+            "PurchaseOption": "No Upfront"
+          }
+        }
+      }
+    },
+    "version": "20261215000000"
+  },
+  {
+    "product": {
+      "productFamily": "Database Instance",
+      "attributes": {
+        "servicecode": "AmazonRDS",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "InstanceUsage:db.r5.large",
+        "productFamily": "Database Instance",
+        "instanceType": "db.r5.large",
+        "vcpu": "2",
+        "memory": "16 GiB",
+        "databaseEngine": "MySQL",
+        "deploymentOption": "Single-AZ"
+      },
+      "sku": "K5RAM3RE2W7U73JS"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonRDS",
+    "terms": {
+      "OnDemand": {
+        "K5RAM3RE2W7U73JS.JRTCKXETXF": {
+          "priceDimensions": {
+            "K5RAM3RE2W7U73JS.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "MySQL Single-AZ db.r5.large instance hour",
+              "appliesTo": [],
+              "rateCode": "K5RAM3RE2W7U73JS.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.2400000000"
+              }
+            }
+          },
+          "sku": "K5RAM3RE2W7U73JS",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      },
+      "Reserved": {
+        "K5RAM3RE2W7U73JS.4NA7Y494T4": {
+          "priceDimensions": {
+            "K5RAM3RE2W7U73JS.4NA7Y494T4.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "1 year standard reserved, no upfront",
+              "appliesTo": [],
+              "rateCode": "K5RAM3RE2W7U73JS.4NA7Y494T4.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.1386000000"
+              }
+            }
+          },
+          "sku": "K5RAM3RE2W7U73JS",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "4NA7Y494T4",
+          "termAttributes": {
+            "LeaseContractLength": "1yr",
+            "OfferingClass": "standard",
+            "PurchaseOption": "No Upfront"
+          }
+        }
+      }
+    },
+    "version": "20261215000000"
+  },
+  {
+    "product": {
+      "productFamily": "Database Storage",
+      "attributes": {
+        "servicecode": "AmazonRDS",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "RDS:GP3-Storage",
+        "productFamily": "Database Storage",
+        "volumeApiName": "rds-gp3"
+      },
+      "sku": "H4R2WBBMX6VRJG4S"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonRDS",
+    "terms": {
+      "OnDemand": {
+        "H4R2WBBMX6VRJG4S.JRTCKXETXF": {
+          "priceDimensions": {
+            "H4R2WBBMX6VRJG4S.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "GB-Mo",
+              "endRange": "Inf",
+              "description": "Provisioned GP3 storage running MySQL",
+              "appliesTo": [],
+              "rateCode": "H4R2WBBMX6VRJG4S.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.1150000000"
+              }
+            }
+          },
+          "sku": "H4R2WBBMX6VRJG4S",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      }
+    },
+    "version": "20261215000000"
+  }
+]

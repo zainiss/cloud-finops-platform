@@ -1,0 +1,74 @@
+[
+  {
+    "product": {
+      "productFamily": "Compute Instance",
+      "attributes": {
+        "servicecode": "AmazonEC2",
+        "location": "Canada (Central)",
+        "locationType": "AWS Region",
+        "regionCode": "ca-central-1",
+        "usagetype": "CAN1-BoxUsage:t3.medium",
+        "productFamily": "Compute Instance",
+        "instanceType": "t3.medium",
+        "vcpu": "2",
+        "memory": "4 GiB",
+        "operatingSystem": "Linux",
+        "tenancy": "Shared",
+        "preInstalledSw": "NA",
+        "capacitystatus": "Used"
+      },
+      "sku": "GXAPN94K3KV7P7UY"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonEC2",
+    "terms": {
+      "OnDemand": {
+        "GXAPN94K3KV7P7UY.JRTCKXETXF": {
+          "priceDimensions": {
+            "GXAPN94K3KV7P7UY.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "On Demand Linux t3.medium Instance Hour",
+              "appliesTo": [],
+              "rateCode": "GXAPN94K3KV7P7UY.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0464000000"
+              }
+            }
+          },
+          "sku": "GXAPN94K3KV7P7UY",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      },
+      "Reserved": {
+        "GXAPN94K3KV7P7UY.4NA7Y494T4": {
+          "priceDimensions": {
+            "GXAPN94K3KV7P7UY.4NA7Y494T4.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "1 year standard reserved, no upfront",
+              "appliesTo": [],
+              "rateCode": "GXAPN94K3KV7P7UY.4NA7Y494T4.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0292000000"
+              }
+            }
+          },
+          "sku": "GXAPN94K3KV7P7UY",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "4NA7Y494T4",
+          "termAttributes": {
+            "LeaseContractLength": "1yr",
+            "OfferingClass": "standard",
+            "PurchaseOption": "No Upfront"
+          }
+        }
+      }
+    },
+    "version": "20261215000000"
+  }
+]

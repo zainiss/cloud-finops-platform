@@ -1,0 +1,125 @@
+[
+  {
+    "product": {
+      "productFamily": "Amazon DynamoDB PayPerRequest Throughput",
+      "attributes": {
+        "servicecode": "AmazonDynamoDB",
+        "location": "Canada (Central)",
+        "locationType": "AWS Region",
+        "regionCode": "ca-central-1",
+        "usagetype": "CAN1-ReadRequestUnits",
+        "productFamily": "Amazon DynamoDB PayPerRequest Throughput",
+        "group": "read-request-units"
+      },
+      "sku": "PM9QE73AGC2H489Q"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonDynamoDB",
+    "terms": {
+      "OnDemand": {
+        "PM9QE73AGC2H489Q.JRTCKXETXF": {
+          "priceDimensions": {
+            "PM9QE73AGC2H489Q.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "ReadRequestUnits",
+              "endRange": "Inf",
+              "description": "On-demand read request units",
+              "appliesTo": [],
+              "rateCode": "PM9QE73AGC2H489Q.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0000001375"
+              }
+            }
+          },
+          "sku": "PM9QE73AGC2H489Q",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      }
+    },
+    "version": "20261215000000"
+  },
+  {
+    "product": {
+      "productFamily": "Amazon DynamoDB PayPerRequest Throughput",
+      "attributes": {
+        "servicecode": "AmazonDynamoDB",
+        "location": "Canada (Central)",
+        "locationType": "AWS Region",
+        "regionCode": "ca-central-1",
+        "usagetype": "CAN1-WriteRequestUnits",
+        "productFamily": "Amazon DynamoDB PayPerRequest Throughput",
+        "group": "write-request-units"
+      },
+      "sku": "EQQDTPXM3BAM6K38"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonDynamoDB",
+    "terms": {
+      "OnDemand": {
+        "EQQDTPXM3BAM6K38.JRTCKXETXF": {
+          "priceDimensions": {
+            "EQQDTPXM3BAM6K38.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "WriteRequestUnits",
+              "endRange": "Inf",
+              "description": "On-demand write request units",
+              "appliesTo": [],
+              "rateCode": "EQQDTPXM3BAM6K38.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0000006875"
+              }
+            }
+          },
+          "sku": "EQQDTPXM3BAM6K38",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      }
+    },
+    "version": "20261215000000"
+  },
+  {
+    "product": {
+      "productFamily": "Database Storage",
+      "attributes": {
+        "servicecode": "AmazonDynamoDB",
+        "location": "Canada (Central)",
+        "locationType": "AWS Region",
+        "regionCode": "ca-central-1",
+        "usagetype": "CAN1-TimedStorage-ByteHrs",
+        "productFamily": "Database Storage",
+        "group": "storage"
+      },
+      "sku": "XMP22N56QV3R5RHW"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonDynamoDB",
+    "terms": {
+      "OnDemand": {
+        "XMP22N56QV3R5RHW.JRTCKXETXF": {
+          "priceDimensions": {
+            "XMP22N56QV3R5RHW.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "GB-Mo",
+              "endRange": "Inf",
+              "description": "Table storage beyond the first 25 free GB-months",
+              "appliesTo": [],
+              "rateCode": "XMP22N56QV3R5RHW.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.2750000000"
+              }
+            }
+          },
+          "sku": "XMP22N56QV3R5RHW",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      }
+    },
+    "version": "20261215000000"
+  }
+]

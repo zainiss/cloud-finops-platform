@@ -1,0 +1,123 @@
+[
+  {
+    "ServiceCode": "AWSBackup",
+    "AttributeNames": [
+      "group",
+      "location",
+      "locationType",
+      "productFamily",
+      "regionCode",
+      "servicecode",
+      "usagetype"
+    ]
+  },
+  {
+    "ServiceCode": "AWSELB",
+    "AttributeNames": [
+      "group",
+      "location",
+      "locationType",
+      "productFamily",
+      "regionCode",
+      "servicecode",
+      "usagetype"
+    ]
+  },
+  {
+    "ServiceCode": "AWSLambda",
+    "AttributeNames": [
+      "group",
+      "location",
+      "locationType",
+      "productFamily",
+      "regionCode",
+      "servicecode",
+      "usagetype"
+    ]
+  },
+  {
+    "ServiceCode": "AmazonAthena",
+    "AttributeNames": [
+      "group",
+      "location",
+      "locationType",
+      "productFamily",
+      "regionCode",
+      "servicecode",
+      "usagetype"
+    ]
+  },
+  {
+    "ServiceCode": "AmazonCloudWatch",
+    "AttributeNames": [
+      "group",
+      "location",
+      "locationType",
+      "productFamily",
+      "regionCode",
+      "servicecode",
+      "usagetype"
+    ]
+  },
+  {
+    "ServiceCode": "AmazonDynamoDB",
+    "AttributeNames": [
+      "group",
+      "location",
+      "locationType",
+      "productFamily",
+      "regionCode",
+      "servicecode",
+      "usagetype"
+    ]
+  },
+  {
+    "ServiceCode": "AmazonEC2",
+    "AttributeNames": [
+      "capacitystatus",
+      "group",
+      "instanceType",
+      "location",
+      "locationType",
+      "memory",
+      "operatingSystem",
+      "preInstalledSw",
+      "productFamily",
+      "regionCode",
+      "servicecode",
+      "tenancy",
+      "usagetype",
+      "vcpu",
+      "volumeApiName"
+    ]
+  },
+  {
+    "ServiceCode": "AmazonRDS",
+    "AttributeNames": [
+      "databaseEngine",
+      "deploymentOption",
+      "instanceType",
+      "location",
+      "locationType",
+      "memory",
+      "productFamily",
+      "regionCode",
+      "servicecode",
+      "usagetype",
+      "vcpu",
+      "volumeApiName"
+    ]
+  },
+  {
+    "ServiceCode": "AmazonS3",
+    "AttributeNames": [
+      "location",
+      "locationType",
+      "productFamily",
+      "regionCode",
+      "servicecode",
+      "storageClass",
+      "usagetype"
+    ]
+  }
+]

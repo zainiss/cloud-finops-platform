@@ -1,0 +1,125 @@
+[
+  {
+    "product": {
+      "productFamily": "AWS Backup Storage",
+      "attributes": {
+        "servicecode": "AWSBackup",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "USE1-WarmStorage-ByteHrs-S3",
+        "productFamily": "AWS Backup Storage",
+        "group": "s3-warm-backup"
+      },
+      "sku": "TQA3GRWUJEG8JJR9"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AWSBackup",
+    "terms": {
+      "OnDemand": {
+        "TQA3GRWUJEG8JJR9.JRTCKXETXF": {
+          "priceDimensions": {
+            "TQA3GRWUJEG8JJR9.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "GB-Mo",
+              "endRange": "Inf",
+              "description": "Warm backup storage for S3",
+              "appliesTo": [],
+              "rateCode": "TQA3GRWUJEG8JJR9.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0500000000"
+              }
+            }
+          },
+          "sku": "TQA3GRWUJEG8JJR9",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      }
+    },
+    "version": "20261215000000"
+  },
+  {
+    "product": {
+      "productFamily": "AWS Backup Storage",
+      "attributes": {
+        "servicecode": "AWSBackup",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "USE1-WarmStorage-ByteHrs-DynamoDB",
+        "productFamily": "AWS Backup Storage",
+        "group": "dynamodb-warm-backup"
+      },
+      "sku": "BDA88AFG62QJEG2F"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AWSBackup",
+    "terms": {
+      "OnDemand": {
+        "BDA88AFG62QJEG2F.JRTCKXETXF": {
+          "priceDimensions": {
+            "BDA88AFG62QJEG2F.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "GB-Mo",
+              "endRange": "Inf",
+              "description": "Warm backup storage for DynamoDB",
+              "appliesTo": [],
+              "rateCode": "BDA88AFG62QJEG2F.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.1000000000"
+              }
+            }
+          },
+          "sku": "BDA88AFG62QJEG2F",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      }
+    },
+    "version": "20261215000000"
+  },
+  {
+    "product": {
+      "productFamily": "AWS Backup Storage",
+      "attributes": {
+        "servicecode": "AWSBackup",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "USE1-ColdStorage-ByteHrs-DynamoDB",
+        "productFamily": "AWS Backup Storage",
+        "group": "dynamodb-cold-backup"
+      },
+      "sku": "79MGFBKNXH2RPMUR"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AWSBackup",
+    "terms": {
+      "OnDemand": {
+        "79MGFBKNXH2RPMUR.JRTCKXETXF": {
+          "priceDimensions": {
+            "79MGFBKNXH2RPMUR.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "GB-Mo",
+              "endRange": "Inf",
+              "description": "Cold backup storage for DynamoDB",
+              "appliesTo": [],
+              "rateCode": "79MGFBKNXH2RPMUR.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0300000000"
+              }
+            }
+          },
+          "sku": "79MGFBKNXH2RPMUR",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      }
+    },
+    "version": "20261215000000"
+  }
+]

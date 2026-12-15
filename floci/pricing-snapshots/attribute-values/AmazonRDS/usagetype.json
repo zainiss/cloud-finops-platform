@@ -1,0 +1,23 @@
+[
+  {
+    "Value": "InstanceUsage:db.m5.large"
+  },
+  {
+    "Value": "InstanceUsage:db.r5.large"
+  },
+  {
+    "Value": "InstanceUsage:db.t3.large"
+  },
+  {
+    "Value": "InstanceUsage:db.t3.medium"
+  },
+  {
+    "Value": "InstanceUsage:db.t3.micro"
+  },
+  {
+    "Value": "InstanceUsage:db.t3.small"
+  },
+  {
+    "Value": "RDS:GP3-Storage"
+  }
+]

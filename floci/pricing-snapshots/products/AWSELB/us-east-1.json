@@ -1,0 +1,84 @@
+[
+  {
+    "product": {
+      "productFamily": "Load Balancer-Application",
+      "attributes": {
+        "servicecode": "AWSELB",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "LoadBalancerUsage",
+        "productFamily": "Load Balancer-Application",
+        "group": "alb-hours"
+      },
+      "sku": "37CUWUT8GSNQEPUV"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AWSELB",
+    "terms": {
+      "OnDemand": {
+        "37CUWUT8GSNQEPUV.JRTCKXETXF": {
+          "priceDimensions": {
+            "37CUWUT8GSNQEPUV.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "Hrs",
+              "endRange": "Inf",
+              "description": "Application Load Balancer hour",
+              "appliesTo": [],
+              "rateCode": "37CUWUT8GSNQEPUV.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0225000000"
+              }
+            }
+          },
+          "sku": "37CUWUT8GSNQEPUV",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      }
+    },
+    "version": "20261215000000"
+  },
+  {
+    "product": {
+      "productFamily": "Load Balancer-Application",
+      "attributes": {
+        "servicecode": "AWSELB",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "LCUUsage",
+        "productFamily": "Load Balancer-Application",
+        "group": "alb-lcu"
+      },
+      "sku": "P2XGEJ8N3KU52WA8"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AWSELB",
+    "terms": {
+      "OnDemand": {
+        "P2XGEJ8N3KU52WA8.JRTCKXETXF": {
+          "priceDimensions": {
+            "P2XGEJ8N3KU52WA8.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "LCU-Hrs",
+              "endRange": "Inf",
+              "description": "Application Load Balancer capacity unit hour",
+              "appliesTo": [],
+              "rateCode": "P2XGEJ8N3KU52WA8.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0080000000"
+              }
+            }
+          },
+          "sku": "P2XGEJ8N3KU52WA8",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      }
+    },
+    "version": "20261215000000"
+  }
+]

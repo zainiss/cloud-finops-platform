@@ -1,0 +1,12 @@
+# Starts Floci (local AWS emulator) on http://localhost:4566
+# The pricing snapshot folder is built by scripts/build_pricing_snapshot.py
+services:
+  floci:
+    image: floci/floci:latest
+    container_name: floci
+    ports:
+      - "4566:4566"
+    environment:
+      FLOCI_SERVICES_PRICING_SNAPSHOT_PATH: /snapshots
+    volumes:
+      - ./floci/pricing-snapshots:/snapshots:ro

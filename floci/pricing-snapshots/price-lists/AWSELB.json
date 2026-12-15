@@ -1,0 +1,12 @@
+[
+  {
+    "PriceListArn": "arn:aws:pricing:::price-list/aws/AWSELB/USD/20261215000000/us-east-1",
+    "EffectiveDate": "2026-12-01T00:00:00Z",
+    "RegionCode": "us-east-1",
+    "CurrencyCode": "USD",
+    "FileFormats": [
+      "json",
+      "csv"
+    ]
+  }
+]

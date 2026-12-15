@@ -1,0 +1,23 @@
+[
+  {
+    "Value": "CAN1-TimedStorage-ByteHrs"
+  },
+  {
+    "Value": "TimedStorage-ByteHrs"
+  },
+  {
+    "Value": "TimedStorage-GIR-ByteHrs"
+  },
+  {
+    "Value": "TimedStorage-GlacierByteHrs"
+  },
+  {
+    "Value": "TimedStorage-INT-DAA-ByteHrs"
+  },
+  {
+    "Value": "TimedStorage-SIA-ByteHrs"
+  },
+  {
+    "Value": "TimedStorage-ZIA-ByteHrs"
+  }
+]

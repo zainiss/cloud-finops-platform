@@ -1,0 +1,43 @@
+[
+  {
+    "product": {
+      "productFamily": "Storage Snapshot",
+      "attributes": {
+        "servicecode": "AmazonEC2",
+        "location": "US West (Oregon)",
+        "locationType": "AWS Region",
+        "regionCode": "us-west-2",
+        "usagetype": "USW2-EBS:SnapshotUsage",
+        "productFamily": "Storage Snapshot",
+        "group": "ebs-snapshot"
+      },
+      "sku": "CNYETXBBP73CTYPG"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonEC2",
+    "terms": {
+      "OnDemand": {
+        "CNYETXBBP73CTYPG.JRTCKXETXF": {
+          "priceDimensions": {
+            "CNYETXBBP73CTYPG.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "GB-Mo",
+              "endRange": "Inf",
+              "description": "EBS snapshot data stored",
+              "appliesTo": [],
+              "rateCode": "CNYETXBBP73CTYPG.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0500000000"
+              }
+            }
+          },
+          "sku": "CNYETXBBP73CTYPG",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      }
+    },
+    "version": "20261215000000"
+  }
+]

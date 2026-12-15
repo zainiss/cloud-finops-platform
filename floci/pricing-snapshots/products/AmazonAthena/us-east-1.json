@@ -1,0 +1,43 @@
+[
+  {
+    "product": {
+      "productFamily": "Athena Queries",
+      "attributes": {
+        "servicecode": "AmazonAthena",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "USE1-DataScannedInTB",
+        "productFamily": "Athena Queries",
+        "group": "data-scanned"
+      },
+      "sku": "B6WHE3FUNCDQVVX4"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AmazonAthena",
+    "terms": {
+      "OnDemand": {
+        "B6WHE3FUNCDQVVX4.JRTCKXETXF": {
+          "priceDimensions": {
+            "B6WHE3FUNCDQVVX4.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "Terabytes",
+              "endRange": "Inf",
+              "description": "Data scanned by queries",
+              "appliesTo": [],
+              "rateCode": "B6WHE3FUNCDQVVX4.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "5.0000000000"
+              }
+            }
+          },
+          "sku": "B6WHE3FUNCDQVVX4",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      }
+    },
+    "version": "20261215000000"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "PriceListArn": "arn:aws:pricing:::price-list/aws/AmazonDynamoDB/USD/20261215000000/ca-central-1",
+    "EffectiveDate": "2026-12-01T00:00:00Z",
+    "RegionCode": "ca-central-1",
+    "CurrencyCode": "USD",
+    "FileFormats": [
+      "json",
+      "csv"
+    ]
+  },
+  {
+    "PriceListArn": "arn:aws:pricing:::price-list/aws/AmazonDynamoDB/USD/20261215000000/us-east-1",
+    "EffectiveDate": "2026-12-01T00:00:00Z",
+    "RegionCode": "us-east-1",
+    "CurrencyCode": "USD",
+    "FileFormats": [
+      "json",
+      "csv"
+    ]
+  }
+]

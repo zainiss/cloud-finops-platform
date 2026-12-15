@@ -1,0 +1,47 @@
+[
+  {
+    "Value": "BoxUsage:c5.large"
+  },
+  {
+    "Value": "BoxUsage:c5.xlarge"
+  },
+  {
+    "Value": "BoxUsage:m5.2xlarge"
+  },
+  {
+    "Value": "BoxUsage:m5.large"
+  },
+  {
+    "Value": "BoxUsage:m5.xlarge"
+  },
+  {
+    "Value": "BoxUsage:r5.large"
+  },
+  {
+    "Value": "BoxUsage:t3.large"
+  },
+  {
+    "Value": "BoxUsage:t3.medium"
+  },
+  {
+    "Value": "BoxUsage:t3.micro"
+  },
+  {
+    "Value": "BoxUsage:t3.small"
+  },
+  {
+    "Value": "BoxUsage:t3.xlarge"
+  },
+  {
+    "Value": "CAN1-BoxUsage:t3.medium"
+  },
+  {
+    "Value": "EBS:SnapshotUsage"
+  },
+  {
+    "Value": "EBS:VolumeUsage.gp3"
+  },
+  {
+    "Value": "USW2-EBS:SnapshotUsage"
+  }
+]

@@ -1,0 +1,84 @@
+[
+  {
+    "product": {
+      "productFamily": "Serverless",
+      "attributes": {
+        "servicecode": "AWSLambda",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "Request",
+        "productFamily": "Serverless",
+        "group": "requests"
+      },
+      "sku": "GU2ZS9HVP6QTQ7KE"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AWSLambda",
+    "terms": {
+      "OnDemand": {
+        "GU2ZS9HVP6QTQ7KE.JRTCKXETXF": {
+          "priceDimensions": {
+            "GU2ZS9HVP6QTQ7KE.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "Requests",
+              "endRange": "Inf",
+              "description": "Lambda requests ($0.20 per 1M)",
+              "appliesTo": [],
+              "rateCode": "GU2ZS9HVP6QTQ7KE.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0000002000"
+              }
+            }
+          },
+          "sku": "GU2ZS9HVP6QTQ7KE",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      }
+    },
+    "version": "20261215000000"
+  },
+  {
+    "product": {
+      "productFamily": "Serverless",
+      "attributes": {
+        "servicecode": "AWSLambda",
+        "location": "US East (N. Virginia)",
+        "locationType": "AWS Region",
+        "regionCode": "us-east-1",
+        "usagetype": "Lambda-GB-Second",
+        "productFamily": "Serverless",
+        "group": "gb-seconds"
+      },
+      "sku": "TG3M4CAGBA3NYQBH"
+    },
+    "publicationDate": "2026-12-01T00:00:00Z",
+    "serviceCode": "AWSLambda",
+    "terms": {
+      "OnDemand": {
+        "TG3M4CAGBA3NYQBH.JRTCKXETXF": {
+          "priceDimensions": {
+            "TG3M4CAGBA3NYQBH.JRTCKXETXF.6YS6EN2CT7": {
+              "unit": "Lambda-GB-Second",
+              "endRange": "Inf",
+              "description": "Lambda compute duration first tier",
+              "appliesTo": [],
+              "rateCode": "TG3M4CAGBA3NYQBH.JRTCKXETXF.6YS6EN2CT7",
+              "beginRange": "0",
+              "pricePerUnit": {
+                "USD": "0.0000166667"
+              }
+            }
+          },
+          "sku": "TG3M4CAGBA3NYQBH",
+          "effectiveDate": "2026-12-01T00:00:00Z",
+          "offerTermCode": "JRTCKXETXF",
+          "termAttributes": {}
+        }
+      }
+    },
+    "version": "20261215000000"
+  }
+]

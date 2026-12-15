@@ -1,0 +1,20 @@
+[
+  {
+    "Value": "db.m5.large"
+  },
+  {
+    "Value": "db.r5.large"
+  },
+  {
+    "Value": "db.t3.large"
+  },
+  {
+    "Value": "db.t3.medium"
+  },
+  {
+    "Value": "db.t3.micro"
+  },
+  {
+    "Value": "db.t3.small"
+  }
+]

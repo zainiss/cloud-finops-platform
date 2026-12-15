@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+.DS_Store
+# written by the app at run time
+data/pricing_cache.csv
+data/saved_scenarios.json
