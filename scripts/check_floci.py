@@ -96,7 +96,8 @@ def main():
         try:
             result, detail = "Works", summarize(call())
         except Exception as exc:  # noqa: BLE001
-            code = getattr(exc, "response", {}).get("Error", {}).get("Code", type(exc).__name__)
+            resp = getattr(exc, "response", None) or {}
+            code = resp.get("Error", {}).get("Code", type(exc).__name__)
             result, detail = "Not supported" if "Unknown" in code or "NotImpl" in code \
                 else "Error", code
         rows.append({"service": service, "operation": op, "module": module,

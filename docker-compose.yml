@@ -2,7 +2,7 @@
 # The pricing snapshot folder is built by scripts/build_pricing_snapshot.py
 services:
   floci:
-    image: floci/floci:latest
+    image: floci/floci:2.7.0  # the app was built and tested on this version
     container_name: floci
     ports:
       - "4566:4566"

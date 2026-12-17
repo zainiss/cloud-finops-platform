@@ -79,7 +79,7 @@ The repo already contains the pricing snapshot, so this is one command:
 docker compose up -d
 ```
 
-This runs `floci/floci:latest` on `http://localhost:4566` and mounts
+This runs `floci/floci:2.7.0` on `http://localhost:4566` and mounts
 `floci/pricing-snapshots` so the Pricing API returns the prices this project uses.
 The Docker socket is not mounted, so EC2 instances are metadata only (they show as
 running, no real containers start).

@@ -22,7 +22,9 @@ def client(service, region=None):
 def floci_health():
     """Return Floci's health JSON, or None when it is not running."""
     try:
-        r = requests.get(f"{config.FLOCI_ENDPOINT}/_floci/health", timeout=2)
+        with requests.Session() as s:
+            s.trust_env = False  # ignore any system proxy, Floci is local
+            r = s.get(f"{config.FLOCI_ENDPOINT}/_floci/health", timeout=5)
         r.raise_for_status()
         return r.json()
     except Exception:
