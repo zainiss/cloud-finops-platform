@@ -18,7 +18,7 @@ base = ui.baseline_total()
 month = ui.BASELINE_MONTH
 
 ui.source("Simulated bill and metrics, priced with real AWS list prices from Floci")
-st.caption(f"Baseline is the {month} bill ({ui.money(base, 2)}). Savings are estimates of what "
+st.caption(f"Baseline is the {month} bill ({ui.md_money(base, 2)}). Savings are estimates of what "
            "that month would have cost with the change in place. Nothing is changed in Floci "
            "or AWS from this page.")
 
@@ -60,9 +60,10 @@ fig = go.Figure(go.Waterfall(
     text=[ui.money(sc["baseline"])] + [ui.money(-v) for v in by_cat.values] + [ui.money(sc["optimized"])],
     textposition="outside"))
 fig.add_hline(y=config.ORG_MONTHLY_BUDGET, line_dash="dash", line_color="red",
-              annotation_text="Budget")
+              annotation_text="Budget", annotation_position="top left")
 fig.add_hline(y=sc["baseline"] * (1 - target / 100), line_dash="dot", line_color="green",
-              annotation_text=f"{target:.0f}% target")
+              annotation_text=f"{target:.0f}% target",
+              annotation_position="bottom left")
 fig.update_layout(title="From original to optimized monthly cost", yaxis_title="USD",
                   height=460)
 st.plotly_chart(fig, width="stretch")
@@ -90,10 +91,10 @@ st.subheader("Details")
 risk_filter = st.multiselect("Risk", ["Low", "Medium", "High"], default=["Low", "Medium"])
 for r in recs[recs["risk"].isin(risk_filter)].itertuples():
     tag = "✅" if r.rec_id in selected else "⬜"
-    with st.expander(f"{tag} {r.rec_id} · {r.title} · {ui.money(r.savings, 2)}/month · {r.risk} risk"):
+    with st.expander(f"{tag} {r.rec_id} · {r.title} · {ui.md_money(r.savings, 2)}/month · {r.risk} risk"):
         st.markdown(f"**Category:** {r.category}  \n**Department:** {r.department}  \n"
-                    f"**Now:** {ui.money(r.current_monthly, 2)}/month → **after:** "
-                    f"{ui.money(r.optimized_monthly, 2)}/month  \n**Effort:** {r.effort}")
+                    f"**Now:** {ui.md_money(r.current_monthly, 2)}/month → **after:** "
+                    f"{ui.md_money(r.optimized_monthly, 2)}/month  \n**Effort:** {r.effort}")
         st.markdown(f"**Why:** {r.evidence}")
         st.markdown(f"**What to do:** {r.action}")
         st.markdown(f"**Watch out:** {r.caveat}")

@@ -48,6 +48,11 @@ def money(x, decimals=0):
     return f"${x:,.{decimals}f}"
 
 
+def md_money(x, decimals=0):
+    # for st.caption / st.markdown: two $ signs in one line render as math
+    return money(x, decimals).replace("$", r"\$")
+
+
 @st.cache_data(ttl=300, show_spinner="Reading prices from the Floci Pricing API...")
 def catalog():
     return pricing.load_catalog()

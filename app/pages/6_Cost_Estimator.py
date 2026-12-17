@@ -131,6 +131,7 @@ with tab_whatif:
                          "fixed": [res["fixed_instances"]] * 168})
     st.plotly_chart(px.line(week, x="hour", y=["fixed", "auto scaled"], line_shape="hv",
                             title="Servers running during the first week (simulated demand)",
+                            color_discrete_map={"fixed": "#d62728", "auto scaled": "#2ca02c"},
                             labels={"value": "servers", "hour": "hour of the week",
                                     "variable": ""}), width="stretch")
 
@@ -149,10 +150,11 @@ with tab_whatif:
     proj["budget"] = config.ORG_MONTHLY_BUDGET
     st.plotly_chart(px.line(proj, x="month", y=["monthly_cost", "budget"], markers=True,
                             title=f"Bill if usage grows {growth:.1f}% a month",
+                            color_discrete_map={"monthly_cost": "#1f77b4", "budget": "#d62728"},
                             labels={"value": "USD per month", "month": "months from now",
                                     "variable": ""}), width="stretch")
-    st.caption(f"In 12 months the bill would be {ui.money(proj['monthly_cost'].iloc[-1], 2)} a "
-               f"month, or {ui.money(proj['monthly_cost'].sum(), 2)} over the year. "
+    st.caption(f"In 12 months the bill would be {ui.md_money(proj['monthly_cost'].iloc[-1], 2)} a "
+               f"month, or {ui.md_money(proj['monthly_cost'].sum(), 2)} over the year. "
                "Growth is compounded monthly. Default start is the November 2026 simulated bill.")
 
 items = st.session_state["items"]
@@ -197,7 +199,7 @@ b.plotly_chart(px.bar(regions_cmp, x="region", y="monthly_cost", text_auto="$.2f
                       title="Same workload in another region",
                       labels={"monthly_cost": "USD per month", "region": ""}), width="stretch")
 if regions_cmp["lines_without_price"].any():
-    st.caption("Some lines have no captured price in one of the regions and count as $0 there. "
+    st.caption("Some lines have no captured price in one of the regions and count as \\$0 there. "
                "See the Pricing Explorer for which prices were captured.")
 
 st.caption("Assumptions: 730 hours in a month, list prices in USD, no free tier, no data "

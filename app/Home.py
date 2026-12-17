@@ -74,7 +74,7 @@ st.subheader("Demo scenario")
 st.markdown(
     f"{ui.COMPANY} has a **${config.ORG_MONTHLY_BUDGET:,.0f} monthly budget** and wants to cut "
     f"cloud spend by **at least {config.SAVINGS_TARGET_PCT:.0f}%**. In {month} it spent "
-    f"**{ui.money(base)}**. Walk through the pages from top to bottom in the sidebar to see "
+    f"**{ui.md_money(base)}**. Walk through the pages from top to bottom in the sidebar to see "
     "where the money goes, which budgets are in trouble, which servers are oversized and what "
     "the optimized bill would be."
 )

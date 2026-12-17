@@ -21,8 +21,8 @@ dept_budgets = {}
 for col, (dept, amount) in zip(cols[1:], config.DEPARTMENT_BUDGETS.items()):
     dept_budgets[dept] = col.number_input(dept, value=amount, step=50.0)
 if sum(dept_budgets.values()) > org_budget:
-    st.caption(f"Department budgets add up to {ui.money(sum(dept_budgets.values()))}, more "
-               f"than the {ui.money(org_budget)} organization budget, so the organization "
+    st.caption(f"Department budgets add up to {ui.md_money(sum(dept_budgets.values()))}, more "
+               f"than the {ui.md_money(org_budget)} organization budget, so the organization "
                "budget is the real limit.")
 
 months = sorted(bill["month"].unique())

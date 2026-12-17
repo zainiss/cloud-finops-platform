@@ -156,7 +156,7 @@ fig.add_bar(x=fc["month"], y=fc["forecast"], name="Forecast", marker_color="#9ab
 fig.update_layout(title="Monthly cost with 3 month forecast", yaxis_title="USD")
 st.plotly_chart(fig, width="stretch")
 st.caption(f"Straight-line trend on the last 90 days of daily cost (about "
-           f"{ui.money(slope * 30)} more per month). December includes the 14 days already "
+           f"{ui.md_money(slope * 30)} more per month). December includes the 14 days already "
            "spent. The bars show a rough 95% range.")
 
 st.subheader("Tag coverage")

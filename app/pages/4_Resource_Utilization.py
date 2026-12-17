@@ -79,8 +79,10 @@ row = summary[summary["resource_id"] == rid].iloc[0]
 st.markdown(f"**{row['status']}**: {row['reason']}")
 fig = px.line(one, x="timestamp", y=["cpu_pct", "mem_pct"],
               labels={"value": "%", "timestamp": "", "variable": ""},
+              color_discrete_map={"cpu_pct": "#1f77b4", "mem_pct": "#ff7f0e"},
               title=f"{name} ({row['instance_type']}) hourly CPU and memory")
-fig.add_hline(y=utilization.OVER_P95_CPU, line_dash="dot", annotation_text="downsize limit (p95 40%)")
+fig.add_hline(y=utilization.OVER_P95_CPU, line_dash="dot", annotation_text="downsize limit (p95 40%)",
+              annotation_position="bottom left")
 st.plotly_chart(fig, width="stretch")
 
 with st.expander("Rules used"):
