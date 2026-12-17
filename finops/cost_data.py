@@ -1,13 +1,4 @@
-"""Module 2 helpers: cost and usage data.
-
-Two sources:
-  * the Floci Cost Explorer API (GetCostAndUsage). Floci only bills the
-    resources that exist inside the emulator for the time they have existed,
-    so the numbers are real API responses but very small.
-  * data/billing_daily.csv, the SIMULATED six month billing history built by
-    scripts/generate_datasets.py. All trend, anomaly and budget analysis
-    uses this file and the UI labels it as simulated.
-"""
+"""Module 2 helpers: cost and usage data."""
 import datetime as dt
 
 import numpy as np
@@ -90,13 +81,7 @@ def tag_coverage(df):
 
 
 def detect_anomalies(df, group_col="service", window=14, z_threshold=3.0, min_extra=10.0):
-    """Flag days where a group's cost is far above its recent normal.
-
-    For each group we compare a day's cost with the mean and standard
-    deviation of the previous `window` days. A day is an anomaly when the
-    z-score is above the threshold AND the extra spend is at least
-    `min_extra` dollars, so tiny services do not raise noise.
-    """
+    """Flag days where a group's cost is far above its recent normal."""
     daily = df.groupby(["date", group_col])["cost"].sum().unstack(fill_value=0).sort_index()
     rolling_mean = daily.shift(1).rolling(window, min_periods=7).mean()
     rolling_std = daily.shift(1).rolling(window, min_periods=7).std()
@@ -115,12 +100,7 @@ def detect_anomalies(df, group_col="service", window=14, z_threshold=3.0, min_ex
 
 
 def forecast_monthly(df, months_ahead=3, history_days=90):
-    """Simple linear trend on the last `history_days` of daily cost.
-
-    Returns a DataFrame of future months with a forecast and a low/high
-    band (plus/minus the spread of the residuals). This is a straight line,
-    so it is only a rough guide.
-    """
+    """Simple linear trend on the last `history_days` of daily cost."""
     daily = df.groupby("date")["cost"].sum()
     hist = daily[daily.index > daily.index.max() - pd.Timedelta(days=history_days)]
     x = (hist.index - hist.index.min()).days.values
@@ -166,7 +146,7 @@ def month_end_forecast(df, month=None):
     return out
 
 
-# --------------------------------------------------------------- Floci CE API
+# Floci CE API
 def floci_cost_and_usage(start, end, granularity="DAILY", group_by="SERVICE"):
     """Call Floci's GetCostAndUsage and flatten the response."""
     ce = aws_clients.client("ce")
@@ -202,10 +182,7 @@ def floci_ce_window(days=7):
 
 
 def floci_tag_check():
-    """Read every tagged resource from Floci (Tagging API) and report missing tags.
-
-    Also asks Cost Explorer which tag keys it knows about (GetTags).
-    """
+    """Read every tagged resource from Floci (Tagging API) and report missing tags."""
     import datetime as _dt
 
     from finops import config as _config

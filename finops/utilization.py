@@ -1,11 +1,4 @@
-"""Module 10 helpers: resource utilization and rightsizing.
-
-Hourly CPU, memory and network numbers are SIMULATED (Floci does not run
-real workloads). scripts/seed_floci.py writes them into Floci CloudWatch
-with PutMetricData and this module reads them back with GetMetricData,
-so the app uses the real CloudWatch API. If Floci is not running the CSV
-is used instead.
-"""
+"""Module 10 helpers: resource utilization and rightsizing."""
 import datetime as dt
 
 import numpy as np
@@ -29,7 +22,7 @@ LADDERS = [
     ["db.r5.large"],
 ]
 
-# Thresholds (documented in docs/assumptions.md)
+# Thresholds
 IDLE_AVG_CPU = 5
 IDLE_MAX_CPU = 10
 IDLE_AVG_NET_MB = 5
@@ -54,11 +47,7 @@ def cpu_metric(row):
 
 
 def load_from_cloudwatch(resources):
-    """GetMetricData for CPU, memory and network of every resource.
-
-    `resources` is a DataFrame with resource_id and service_code.
-    Returns the same long format as the CSV.
-    """
+    """GetMetricData for CPU, memory and network of every resource."""
     cw = aws_clients.client("cloudwatch")
     queries, meta = [], {}
     for i, r in enumerate(resources.to_dict("records")):

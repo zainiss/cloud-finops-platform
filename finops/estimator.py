@@ -1,11 +1,4 @@
-"""Modules 3 (light) and 4: build a workload and estimate what it costs.
-
-A workload is a list of line items. Each line item points at one price
-in the catalog (service, region, resource key) and says how much of it
-is used per month. All prices come from the Floci Pricing API (real AWS
-list prices), so estimates are list-price estimates before tax, free
-tier and data transfer.
-"""
+"""Modules 3 (light) and 4: build a workload and estimate what it costs."""
 import json
 
 import pandas as pd
@@ -79,7 +72,7 @@ def compare_regions(items, prices, regions):
     return pd.DataFrame(out)
 
 
-# ----------------------------------------------------------- workload builder
+# workload builder
 def build_web_app(region, web_count, web_type, web_hours, db_type, db_storage_gb,
                   s3_gb, s3_class, lambda_requests_m, lambda_ms, lambda_mb, use_alb, logs_gb):
     """Turn simple answers into line items (module 3, light version)."""
@@ -119,7 +112,7 @@ def build_web_app(region, web_count, web_type, web_hours, db_type, db_storage_gb
     return items
 
 
-# ------------------------------------------------------------ saved scenarios
+# saved scenarios
 def load_scenarios():
     if SCENARIO_FILE.exists():
         return json.loads(SCENARIO_FILE.read_text())
@@ -138,7 +131,7 @@ def delete_scenario(name):
     SCENARIO_FILE.write_text(json.dumps(data, indent=2))
 
 
-# ------------------------------------------------------------ what-if analysis
+# what-if analysis
 # Simulated hourly demand shapes, as a share of the busiest hour (1.0).
 # These are made-up shapes for planning, not measurements.
 DEMAND_SHAPES = {
@@ -165,12 +158,7 @@ def growth_projection(start_cost, monthly_growth_pct, months=12):
 
 
 def hourly_instances(shape, peak_instances, min_instances, multiplier=1.0):
-    """Instances needed each hour of a 30-day month (720 hours) under auto scaling.
-
-    peak_instances is how many servers the busiest hour of a normal month
-    needs. The week starts on a Monday. Each hour gets enough servers to
-    cover demand, never fewer than the minimum.
-    """
+    """Instances needed each hour of a 30-day month (720 hours) under auto scaling."""
     import math
     curve = DEMAND_SHAPES[shape]
     weekend = WEEKEND_FACTOR[shape]

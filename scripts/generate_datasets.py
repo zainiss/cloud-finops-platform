@@ -1,20 +1,4 @@
-"""Generate the simulated datasets used by the app.
-
-Floci's Cost Explorer only bills the resources that exist inside the
-emulator, for the minutes they have existed, so it never has months of
-history. To show realistic cost analysis this script builds a SIMULATED
-billing history for a fictional company ("Northwind Retail") from:
-
-  * data/resource_inventory.csv  (what the company runs)
-  * data/aws_price_catalog.csv   (real AWS list prices)
-
-Outputs (all clearly simulated, fixed random seed so they are repeatable):
-  data/billing_daily.csv      one row per resource per day, 2026-06-01 to 2026-12-14
-  data/utilization_hourly.csv hourly CPU / memory / network for 2026-12-01 to 2026-12-14
-
-Usage:
-    python scripts/generate_datasets.py
-"""
+"""Generate the simulated datasets used by the app."""
 import sys
 from pathlib import Path
 
@@ -119,7 +103,7 @@ def build_billing(inventory, prices, rng):
     return billing[cols].sort_values(["date", "service", "resource_id"])
 
 
-# ---------------------------------------------------------------- utilization
+# utilization
 def utilization_profile(name, hours, rng):
     """Return (cpu %, memory %, network MB) arrays for one instance."""
     n = len(hours)

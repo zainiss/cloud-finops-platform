@@ -1,15 +1,4 @@
-"""Module 7: optimization engine.
-
-Builds a list of recommendations from three inputs:
-  * last month's simulated bill per resource (the baseline)
-  * the utilization summary from finops.utilization
-  * real AWS list prices (on-demand and 1-year reserved)
-
-Every recommendation is HYPOTHETICAL. It estimates what the bill would
-have been if the change had been in place for the whole month, and it
-says what must be checked before acting. Savings are never applied to a
-resource by looking at CPU alone.
-"""
+"""Module 7: optimization engine."""
 from dataclasses import asdict, dataclass, field
 
 import pandas as pd
@@ -72,7 +61,7 @@ def build_recommendations(billing, util_summary, prices, month="2026-11"):
     def row(rid):
         return base.loc[rid]
 
-    # 1. Idle instances -------------------------------------------------------
+    # 1. Idle instances
     for rid, u in util[util["status"] == "Idle"].iterrows():
         b = row(rid)
         add(category="Idle resources", title=f"Stop and remove idle instance {b.resource_name}",
@@ -84,7 +73,7 @@ def build_recommendations(billing, util_summary, prices, month="2026-11"):
             caveat="Low CPU alone is not proof. Network, memory and missing ownership all point the same way, but the owner still has to confirm.",
             assumptions=["AMI snapshot storage is small and not counted."])
 
-    # 2. Unattached volumes ---------------------------------------------------
+    # 2. Unattached volumes
     orphan = base[(base.index.str.startswith("vol-")) & (base["department"] == "(untagged)")]
     for rid, b in orphan.iterrows():
         add(category="Idle resources", title="Delete unattached EBS volumes",
@@ -96,7 +85,7 @@ def build_recommendations(billing, util_summary, prices, month="2026-11"):
             caveat="If a snapshot is kept it costs $0.05 per GB-month, which lowers the saving.",
             assumptions=["gp3 at $0.08 per GB-month (us-east-1)."])
 
-    # 3. Schedules for off-hours idle -----------------------------------------
+    # 3. Schedules for off-hours idle
     for rid, u in util[util["status"] == "Off-hours idle"].iterrows():
         b = row(rid)
         is_dev = b.department == "Development"
@@ -115,7 +104,7 @@ def build_recommendations(billing, util_summary, prices, month="2026-11"):
             assumptions=[f"{hours:.0f} running hours instead of 730 per month.",
                          "Attached EBS still bills while stopped (not counted here)."])
 
-    # 4. Rightsizing ----------------------------------------------------------
+    # 4. Rightsizing
     for rid, u in util[util["status"].isin(["Over-provisioned", "Under-provisioned"])].iterrows():
         b = row(rid)
         new_type = u.suggested_type
@@ -137,7 +126,7 @@ def build_recommendations(billing, util_summary, prices, month="2026-11"):
             if not up else "Not a saving. Included so the optimized total is honest.",
             assumptions=[f"{u.instance_type} ${old_price}/h vs {new_type} ${new_price}/h on-demand."])
 
-    # 5. Reserved instances for steady right-sized production -------------------
+    # 5. Reserved instances for steady right-sized production
     steady = util[(util["status"] == "Right-sized") & (util["environment"] == "Production")]
     for rid, u in steady.iterrows():
         b = row(rid)
@@ -154,7 +143,7 @@ def build_recommendations(billing, util_summary, prices, month="2026-11"):
             caveat="You pay for the full year even if the server is removed or resized.",
             assumptions=[f"On-demand ${od}/h vs reserved ${ri}/h ({(1 - ri / od) * 100:.0f}% off)."])
 
-    # 6. S3 lifecycle tiering -------------------------------------------------
+    # 6. S3 lifecycle tiering
     s3_moves = {
         "s3-dev-artifacts-old": ("Glacier Flexible Retrieval", "Builds older than 90 days are almost never used."),
         "s3-shop-logs": ("Glacier Flexible Retrieval", "Logs are kept for audit and read only if there is an incident."),
@@ -177,7 +166,7 @@ def build_recommendations(billing, util_summary, prices, month="2026-11"):
             caveat="Retrieval fees and a 90-day minimum storage time apply. Transition requests cost a little once.",
             assumptions=[f"Standard ${std_price}/GB-month vs {target} ${new_price}/GB-month."])
 
-    # 7. Log volume -----------------------------------------------------------
+    # 7. Log volume
     if "cw-cs-logs" in base.index:
         b = row("cw-cs-logs")
         add(category="Logging and monitoring",
@@ -190,7 +179,7 @@ def build_recommendations(billing, util_summary, prices, month="2026-11"):
             caveat="Less detail when debugging. DEBUG can be switched on again for a short time.",
             assumptions=["INFO level writes about 30% of the DEBUG volume (estimate)."])
 
-    # 8. Athena query cost ----------------------------------------------------
+    # 8. Athena query cost
     if "athena-ana" in base.index:
         b = row("athena-ana")
         add(category="Query optimization",
@@ -203,7 +192,7 @@ def build_recommendations(billing, util_summary, prices, month="2026-11"):
             caveat="Needs data engineering time. The 60% cut is an estimate; real results depend on the queries.",
             assumptions=["Columnar format plus partitions cut data scanned by about 60%."])
 
-    # 9. Backup retention -----------------------------------------------------
+    # 9. Backup retention
     if "bkp-ebs-snapshots" in base.index:
         b = row("bkp-ebs-snapshots")
         base_gb, daily_gb = 1500, 50
@@ -234,7 +223,7 @@ def build_recommendations(billing, util_summary, prices, month="2026-11"):
             caveat="Cold storage has a 90-day minimum and restores take longer.",
             assumptions=[f"About {share_cold:.0%} of backups are older than 30 days; warm ${warm} vs cold ${cold} per GB-month."])
 
-    # 10. Tagging (governance, no direct saving) ------------------------------
+    # 10. Tagging (governance, no direct saving)
     untagged = base[base["department"] == "(untagged)"]
     missing_cc = billing[(billing["month"] == month) & (billing["cost_center"] == "(untagged)")]
     if len(untagged) or len(missing_cc):
@@ -288,11 +277,7 @@ PRESETS = ["Recommended (low risk plus performance fixes)", "Low risk only", "Lo
 
 
 def preset(recs, name):
-    """Rec ids for a named preset.
-
-    Recommended = every low risk change plus the performance fixes, so no
-    server that is short on capacity is left as it is.
-    """
+    """Rec ids for a named preset."""
     if name == "Low risk only":
         return recs.loc[recs["risk"] == "Low", "rec_id"].tolist()
     if name == "Low and medium risk":

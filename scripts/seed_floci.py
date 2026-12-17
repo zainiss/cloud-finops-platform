@@ -1,19 +1,4 @@
-"""Load the demo company into Floci.
-
-Creates, inside the local Floci emulator only:
-  * tagged EC2 instances for every compute resource in the inventory
-  * tagged S3 buckets
-  * a DynamoDB table for the support system
-  * AWS Budgets (organization + 5 departments) with 50/80/100% alerts
-  * 14 days of hourly CloudWatch metrics (CPU, memory, network) taken from
-    data/utilization_hourly.csv (simulated values)
-
-Run it after Floci is up and after scripts/generate_datasets.py.
-It is safe to run more than once.
-
-Usage:
-    python scripts/seed_floci.py
-"""
+"""Load the demo company into Floci."""
 import sys
 from pathlib import Path
 

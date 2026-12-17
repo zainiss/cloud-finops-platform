@@ -1,9 +1,4 @@
-"""Module 1 helpers: read prices from the Floci Pricing API.
-
-Floci serves the pricing snapshot built from data/aws_price_catalog.csv
-(real AWS list prices captured on 2026-12-15). If Floci is not running,
-the same CSV is read directly so the app still works, and the UI says so.
-"""
+"""Module 1 helpers: read prices from the Floci Pricing API."""
 import json
 
 import pandas as pd

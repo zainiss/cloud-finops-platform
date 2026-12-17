@@ -1,7 +1,4 @@
-"""Cloud FinOps Platform - home page.
-
-Run with:  streamlit run app/Home.py
-"""
+"""Cloud FinOps Platform - home page."""
 import sys
 from pathlib import Path
 
@@ -50,17 +47,7 @@ with left:
 with right:
     st.subheader("What this app does")
     st.markdown(
-        """
-| Page | Module in the brief |
-|---|---|
-| Pricing Explorer | 1. Pricing Explorer |
-| Cost Explorer | 2. Cost Explorer |
-| Budget Management | 9. Budget Management |
-| Resource Utilization | 10. Utilization and Rightsizing |
-| Optimization Engine | 7. Optimization Engine |
-| Cost Estimator | 4. Cost Estimator (with a light version of 3. Builder) |
-| Reports | CSV and PDF report |
-"""
+        """"""
     )
     st.subheader("Where the data comes from")
     st.markdown(

@@ -16,7 +16,7 @@ ui.page_setup("Cost Explorer", "Module 2: where the money goes, trends, anomalie
 source = st.radio("Data source", ["Simulated billing history (6 months)",
                                   "Floci Cost Explorer API (live)"], horizontal=True)
 
-# ----------------------------------------------------------------- Floci live
+# Floci live
 if source.startswith("Floci"):
     ui.source(config.SOURCE_FLOCI)
     st.info("Floci's GetCostAndUsage prices the resources that exist inside the emulator for "
@@ -62,7 +62,7 @@ if source.startswith("Floci"):
                      width="stretch")
     st.stop()
 
-# ---------------------------------------------------------------- simulated
+# simulated
 bill = ui.billing()
 ui.source(config.SOURCE_SIMULATED)
 

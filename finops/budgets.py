@@ -88,7 +88,7 @@ def alerts(budget_df, forecast_df=None):
     return msgs
 
 
-# ------------------------------------------------------------- Floci Budgets
+# Floci Budgets
 def _budget_payload(name, amount, department=None):
     budget = {
         "BudgetName": name,

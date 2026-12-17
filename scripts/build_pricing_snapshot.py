@@ -1,14 +1,4 @@
-"""Build a Floci pricing snapshot from data/aws_price_catalog.csv.
-
-Floci's Pricing API reads its price data from a folder of JSON files.
-The bundled snapshot only has a handful of SKUs, so this script writes a
-bigger one from the real AWS list prices saved in the catalog CSV.
-Floci is then started with FLOCI_SERVICES_PRICING_SNAPSHOT_PATH pointing
-at the output folder (see docker-compose.yml).
-
-Usage:
-    python scripts/build_pricing_snapshot.py
-"""
+"""Build a Floci pricing snapshot from data/aws_price_catalog.csv."""
 import csv
 import json
 import shutil

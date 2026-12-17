@@ -1,10 +1,4 @@
-"""Write the PDF report and CSV files to reports/ without opening the app.
-
-Usage:
-    python scripts/build_report.py            # recommended plan
-    python scripts/build_report.py --low      # low risk only
-    python scripts/build_report.py --medium   # low and medium risk
-"""
+"""Write the PDF report and CSV files to reports/ without opening the app."""
 import sys
 from pathlib import Path
 

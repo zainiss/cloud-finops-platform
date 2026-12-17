@@ -1,12 +1,4 @@
-"""Check which AWS operations the installed Floci version supports.
-
-The brief asks us to verify this before building each module. This script
-calls every operation the platform uses (plus a few it would like to use)
-and prints a table. Results are also saved to docs/floci_check_results.csv.
-
-Usage:
-    python scripts/check_floci.py
-"""
+"""Check which AWS operations the installed Floci version supports."""
 import datetime as dt
 import sys
 from pathlib import Path
@@ -103,7 +95,7 @@ def main():
         rows.append({"service": service, "operation": op, "module": module,
                      "result": result, "detail": detail})
         print(f"{service:14} {op:32} {result:14} {detail}")
-    out = config.ROOT / "docs" / "floci_check_results.csv"
+    out = config.ROOT / "reports" / "floci_check_results.csv"
     out.parent.mkdir(exist_ok=True)
     pd.DataFrame(rows).to_csv(out, index=False)
     print(f"\nSaved {out}")
